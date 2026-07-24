@@ -1,54 +1,32 @@
-@if ($paginator->lastPage() > 1)
-    <div class="row portfolio container">
-        <div class="col-12 load-more">
-            @if ($paginator->currentPage() > 1)
-                <a class="btn" href="{{ $paginator->url($paginator->currentPage()-1) }}">Prev</a>
-            @endif
+@if ($paginator->hasPages())
+    <nav class="blog-pagination" aria-label="Blog pagination">
+        @if ($paginator->onFirstPage())
+            <span class="disabled">← Previous</span>
+        @else
+            <a href="{{ $paginator->previousPageUrl() }}" rel="prev">← Previous</a>
+        @endif
 
-            @for ($i = 1; $i <= $paginator->lastPage(); $i++)
-                <a href="{{ $paginator->url($i) }}" class="page2{{ $i == $paginator->currentPage() ? ' current' : '' }}">{{ $i }}</a>
-            @endfor
-
-            @if ($paginator->currentPage() < $paginator->lastPage())
-                <a class="btn" href="{{ $paginator->url($paginator->currentPage()+1) }}">Next</a>
-            @endif
+        <div>
+            @foreach ($elements as $element)
+                @if (is_string($element))
+                    <span class="dots">{{ $element }}</span>
+                @endif
+                @if (is_array($element))
+                    @foreach ($element as $page => $url)
+                        @if ($page == $paginator->currentPage())
+                            <span class="active">{{ $page }}</span>
+                        @else
+                            <a href="{{ $url }}">{{ $page }}</a>
+                        @endif
+                    @endforeach
+                @endif
+            @endforeach
         </div>
-    </div>
-    <style>
-        .load-more {
-            text-align: center;
-            margin-top: 20px;
-        }
 
-        .btn {
-            display: inline-block;
-            padding: 8px 16px;
-            background-color: mediumpurple;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 4px;
-            margin: 0 4px;
-        }
-
-        .page2 {
-            display: inline-block;
-            padding: 8px 12px;
-            background-color: #fff;
-            color: mediumpurple;
-            text-decoration: none;
-            border: 1px solid mediumpurple;
-            border-radius: 4px;
-            margin: 0 4px;
-        }
-
-        .page2.current {
-            background-color: mediumpurple;
-            color: #fff;
-        }
-
-        a {
-            font-weight: bolder;
-            font-size: 14px;
-        }
-    </style>
+        @if ($paginator->hasMorePages())
+            <a href="{{ $paginator->nextPageUrl() }}" rel="next">Next →</a>
+        @else
+            <span class="disabled">Next →</span>
+        @endif
+    </nav>
 @endif

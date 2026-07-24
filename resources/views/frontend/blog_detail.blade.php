@@ -1,147 +1,93 @@
 @extends('frontend.app')
-@section('title', 'blog details')
+
+@section('title', $blog->subject)
 
 @section('content')
-<!-- Page Title -->
-    <section class="page-title" style="background-image:url({{asset('frontend/images/bg4.jpg')}})">
-        <div class="auto-container">
-            <div class="content-box">
-                <h1>{{$blog->subject}}</h1>
-                <ul class="bread-crumb">
-                    <li><a class="home" href="#!"><span class="fa fa-home"></span></a></li>
-                    <li>Blog detail</li>
-                </ul>
+<main class="wow-blog">
+    <article class="blog-article">
+        <header class="article-header">
+            <div class="article-container">
+                <a class="blog-back" href="{{ route('blog.index') }}">← Back to the journal</a>
+                <a class="article-category" href="{{ optional($blog->cat)->category_url ? route('blog.category', $blog->cat->category_url) : route('blog.index') }}">
+                    {{ optional($blog->cat)->name ?? 'Wowcard journal' }}
+                </a>
+                <h1>{{ $blog->subject }}</h1>
+                <p>{{ \Illuminate\Support\Str::limit(trim(strip_tags($blog->content)), 180) }}</p>
+                <div class="article-meta">
+                    <div class="article-author"><span>W</span><div><strong>Wowcard team</strong><small>Ideas for better gifting</small></div></div>
+                    <i></i>
+                    <span>{{ $blog->created_at->format('j F Y') }}</span>
+                    <i></i>
+                    <span>{{ max(1, ceil(str_word_count(strip_tags($blog->content)) / 200)) }} min read</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="article-container article-image">
+            <img src="{{ asset($blog->image) }}" alt="{{ $blog->subject }}">
+        </div>
+
+        <div class="article-container article-layout">
+            <aside class="article-share">
+                <span>Share</span>
+                @php($currentUrl = urlencode(URL::current()))
+                <a href="https://www.facebook.com/sharer/sharer.php?u={{ $currentUrl }}" target="_blank" rel="noopener" aria-label="Share on Facebook">f</a>
+                <a href="https://twitter.com/intent/tweet?url={{ $currentUrl }}&text={{ urlencode($blog->subject) }}" target="_blank" rel="noopener" aria-label="Share on X">𝕏</a>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ $currentUrl }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
+            </aside>
+            <div>
+                <div class="article-prose">{!! $blog->content !!}</div>
+                <div class="article-end">
+                    <span>✦</span>
+                    <p>Thoughtful giving starts with the freedom to choose.</p>
+                    <a href="{{ route('shop.index') }}">Explore Wowcards →</a>
+                </div>
             </div>
         </div>
-    </section>
 
-    <div class="sidebar-page-container">
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="post-wrapper">
-                        <!-- Single Blog Post -->
-                        <div class="single-blog-post">
-                            <div class="inner-box">
-                                <div class="top-content">
-                                    <h2>{{$blog->subject}}</h2>
-                                    <div class="post-info">
-                                        <div class="author">
-                                            <div class="author-thumb"><img style="height:70px; width:70px; border-radius:10%;" src="{{asset('frontend/images/resource/author-thumb-1.jpg')}}" alt="Awesome Image"></div>
-                                            <div class="author-title"><a href="#">Admin</a></div>
-                                        </div>
-                                        <div class="date"><span class="flaticon-clock"></span>@php
-                                                $inputDate = new DateTime($blog->created_at);
-                                                $datePart = $inputDate->format('Y-m-d');
-                                                $outputDateString = DateTime::createFromFormat('Y-m-d', $datePart)->format('j M. Y');
-                                            @endphp
-                                            {{$outputDateString}}</div>
-                                        <div class="category"><span class="flaticon-folder"></span>{{optional($blog->cat)->name}}</div>
-{{--                                        <div class="views"><span class="flaticon-eye"></span>21 Views</div>--}}
-                                    </div>
-                                    <div class="image"><img src="{{asset($blog->image)}}" alt=""></div>
-                                    <div class="text">{{$blog->content}}</div>
-
-
-
-                                    <div class="post-tag">
-
-                                        <?php $currentUrl = URL::current(); ?>
-                                        <ul class="social-icon-three">
-                                            <li><a href="http://www.facebook.com/share.php?u={{$currentUrl}}" target="_blank"><span class="fa fa-facebook"></span></a></li>
-                                            <li><a href="https://twitter.com/share?url={{$currentUrl}}&amp;text={{$blog->subject}}&amp;hashtags=" target="_blank"><span class="fa fa-twitter"></span></a></li>
-{{--                                            <li><a href="#"><span class="fa fa-skype"></span></a></li>--}}
-                                            <li><a href="http://www.linkedin.com/shareArticle?mini=true&amp;url={{$currentUrl}}" target="_blank"><span class="fa fa-linkedin"></span></a></li>
-                                        </ul>
-                                    </div>
+        <section class="article-discussion">
+            <div class="article-container discussion-grid">
+                <div>
+                    <div class="discussion-title">
+                        <span>Join the conversation</span>
+                        <h2>{{ $comments->count() }} {{ \Illuminate\Support\Str::plural('comment', $comments->count()) }}</h2>
+                    </div>
+                    <div class="comment-list">
+                        @forelse($comments as $comment)
+                            <article class="comment-item">
+                                <div class="comment-avatar">{{ \Illuminate\Support\Str::upper(\Illuminate\Support\Str::substr($comment->name, 0, 1)) }}</div>
+                                <div>
+                                    <div class="comment-head"><strong>{{ $comment->name }}</strong><span>{{ $comment->created_at->format('j M Y') }}</span></div>
+                                    <p>{{ $comment->message }}</p>
                                 </div>
-                                <div class="bottom-content">
-
-                                    <div class="comments-area">
-                                        <div class="group-title">
-                                            <h2>Read Comments ({{count($comments)}})</h2>
-                                        </div>
-
-                                        @if(count($comments) > 0)
-                                            @foreach($comments as $comment)
-
-
-                                            <div class="comment-box">
-                                                <div class="comment">
-                                                    <div class="author-thumb"><img style="height:70px; width:70px; border-radius:10%;" src="https://thumbs.dreamstime.com/b/person-icon-flat-design-template-isolated-avatar-sign-vector-illustration-symbol-205838170.jpg" alt="Awesome Image"></div>
-                                                    <div class="comment-inner">
-                                                        <div class="comment-info">{{$comment->name}}<span class="date">@php
-                                                                    $inputDate = new DateTime($comment->created_at);
-                                                                    $datePart = $inputDate->format('Y-m-d');
-                                                                    $outputDateString = DateTime::createFromFormat('Y-m-d', $datePart)->format('j M. Y');
-                                                                @endphp
-                                                                {{$outputDateString}}</span></div>
-                                                        <div class="text">{{$comment->message}} </div>
-
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            @endforeach
-                                        @else
-                                            <h3  style="color:chocolate; font-weight: bolder; margin: 40px 0px;" class="">No Comment Yet</h3>
-                                        @endif
-                                        <!--Comment Box-->
-
-                                        <!--Comment Box-->
-
-                                    </div>
-                                    <!-- Comment form -->
-                                    <div class="comment-form">
-                                        <div class="group-title">
-                                            <h2>Leave a Reply</h2>
-                                        </div>
-                                        <form method="post" action="{{route('comment.save')}}">
-                                            @csrf
-                                            <input type="hidden"  name="post_id" value="{{$blog->id}}"/>
-                                            @auth
-                                                <div class="row clearfix">
-
-                                                    <div class="col-md-12 form-group">
-                                                        <input type="hidden" name="name" value="{{Auth::user()->name}}" placeholder="Name*">
-                                                    </div>
-
-                                                    <div class="col-md-12 form-group">
-                                                        <textarea required name="message" placeholder="Comment..."></textarea>
-                                                    </div>
-
-                                                @else
-                                                <div class="row clearfix">
-
-                                                    <div class="col-md-12 form-group">
-                                                        <input type="text" name="name" placeholder="Name*" required="">
-                                                    </div>
-
-                                                    <div class="col-md-12 form-group">
-                                                        <textarea required name="message" placeholder="Comment..."></textarea>
-                                                    </div>
-
-                                                    @endauth
-
-                                                <div class="col-md-12 form-group">
-                                                    <button class="theme-btn btn-style-one" type="submit" name="submit-form"><span>Post Comment</span></button>
-                                                </div>
-                                            </div>
-                                        </form>
-                                    </div>
-                                    <!-- End Form -->
-                                </div>
-                            </div>
-                        </div>
+                            </article>
+                        @empty
+                            <div class="comment-empty"><span>💬</span><p>No comments yet. Be the first to share your thoughts.</p></div>
+                        @endforelse
                     </div>
                 </div>
-                <div class="col-lg-4">
-                    @include('frontend.blog_sidebar')
+
+                <div class="comment-form-card">
+                    <span>Have something to add?</span>
+                    <h2>Leave a reply</h2>
+                    <p>Your perspective could make this story even more useful.</p>
+                    <form method="post" action="{{ route('comment.save') }}">
+                        @csrf
+                        <input type="hidden" name="post_id" value="{{ $blog->id }}">
+                        @auth
+                            <input type="hidden" name="name" value="{{ Auth::user()->name }}">
+                        @else
+                            <label for="comment-name">Your name</label>
+                            <input id="comment-name" type="text" name="name" value="{{ old('name') }}" placeholder="Enter your name" required>
+                        @endauth
+                        <label for="comment-message">Your comment</label>
+                        <textarea id="comment-message" name="message" placeholder="Share your thoughts..." required>{{ old('message') }}</textarea>
+                        <button type="submit">Post comment <span>→</span></button>
+                    </form>
                 </div>
             </div>
-        </div>
-    </div>
-
-    <!-- <div id="video-placeholder"></div> -->
-
-
+        </section>
+    </article>
+</main>
+@include('frontend.blog_styles')
 @endsection

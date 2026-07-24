@@ -1,64 +1,41 @@
-<div class="sidebar">
-    <!-- Search Widget -->
-    <div class="sidebar-title">
-        <h4>Search</h4>
-    </div>
-    <div class="sidebar-widget search-box">
-        <form method="get" action="{{route('blog.search')}}">
-            @csrf
-            <div class="form-group">
-                <input type="search" name="search" value="" placeholder="Search...." required="">
-                <button type="submit"><span class="fa fa-search"></span></button>
-            </div>
+<aside class="blog-sidebar">
+    <section class="blog-search-card">
+        <span>Looking for something?</span>
+        <h3>Search the journal</h3>
+        <form method="get" action="{{ route('blog.search') }}">
+            <input type="search" name="search" value="{{ request('search') }}" placeholder="Gift ideas, occasions..." required>
+            <button type="submit" aria-label="Search">⌕</button>
         </form>
-    </div>
-    <!-- Category Widget -->
-    <div class="sidebar-widget category-widget-two">
-        <div class="sidebar-title">
-            <h4>Categories</h4>
-        </div>
-        <ul>
+    </section>
+
+    <section class="blog-side-section">
+        <div class="blog-side-title"><span>Explore</span><h3>Categories</h3></div>
+        <div class="blog-categories">
             @foreach($categories as $category)
-                <li>
-                    <div class="wrapper-box">
-                        <div class="image">
-                            <img width="50px" src="{{asset('https://cdn.pixabay.com/photo/2015/11/06/13/25/blog-1027861_640.jpg')}}" alt="">
-                            <span class="post-count">{{$category->blogs_count}}</span>
-                        </div>
-                        <a href="{{route('blog.category', $category->category_url)}}">{{$category->name}}</a>
-                    </div>
-                </li>
+                <a href="{{ route('blog.category', $category->category_url) }}">
+                    <span>{{ $category->name }}</span><b>{{ $category->blogs_count }}</b>
+                </a>
             @endforeach
-
-
-        </ul>
-    </div>
-
-    <!--Popular Posts-->
-    <div class="sidebar-widget post-widget-three">
-        <div class="sidebar-title">
-            <h4>Trending Post</h4>
         </div>
+    </section>
 
-        @foreach($features as $feature)
-            <!-- Post -->
-            <article class="post">
-                <div class="thumb"><img style="width:60px; height:60px;" src="{{asset($feature->image)}}" alt=""><a class="overlay overlay-style-one" href="blog-details.html"></a></div>
-                <div class="content">
-                    <div class="date">@php
-                            $inputDate = new DateTime($feature->created_at);
-                            $datePart = $inputDate->format('Y-m-d');
-                            $outputDateString = DateTime::createFromFormat('Y-m-d', $datePart)->format('j M. Y');
-                        @endphp
-                        {{$outputDateString}}</div>
-                    <h5><a href="#!">{{$feature->subject}}</a></h5>
-                </div>
-            </article>
+    @if($features->isNotEmpty())
+        <section class="blog-side-section">
+            <div class="blog-side-title"><span>Worth a read</span><h3>Recent stories</h3></div>
+            <div class="blog-recent-list">
+                @foreach($features->take(4) as $feature)
+                    <a href="{{ route('blog.detail', $feature->slug) }}">
+                        <img src="{{ asset($feature->image) }}" alt="">
+                        <span><small>{{ $feature->created_at->format('j M Y') }}</small><strong>{{ $feature->subject }}</strong></span>
+                    </a>
+                @endforeach
+            </div>
+        </section>
+    @endif
 
-        @endforeach
-
-
-    </div>
-
-
-</div>
+    <section class="blog-side-cta">
+        <span>Give them the freedom to choose</span>
+        <h3>Find a Wowcard for their next big moment.</h3>
+        <a href="{{ route('shop.index') }}">Explore cards →</a>
+    </section>
+</aside>
