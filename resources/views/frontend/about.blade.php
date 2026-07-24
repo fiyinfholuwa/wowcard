@@ -1,535 +1,347 @@
 @extends('frontend.app')
-@section('title', 'about us')
+
+@section('title', 'About Wowcard')
+
 @section('content')
- <!-- Page Title -->
- <section class="page-title" style="background-image:url({{asset('frontend/images/bg4.jpg')}})">
-        <div class="auto-container">
-            <div class="content-box">
-                <h1>Know About Us</h1>
-                <ul class="bread-crumb">
-                    <li><a class="home" href="{{url('/')}}"><span class="fa fa-home"></span></a></li>
-                    <li>About Us</li>
-                </ul>
+<main class="wow-about">
+    <section class="about-hero">
+        <div class="about-orb about-orb-one"></div>
+        <div class="about-orb about-orb-two"></div>
+        <div class="about-container about-hero-grid">
+            <div class="about-hero-copy">
+                <div class="about-eyebrow"><span></span> About Wowcard</div>
+                <h1>We make giving feel personal—and spending feel <em>purposeful.</em></h1>
+                <p>Wowcard creates prepaid card experiences that give people more choice and help businesses manage everyday payments with less cash and more control.</p>
+                <div class="about-actions">
+                    <a href="{{ route('shop.index') }}" class="about-button about-button-primary">Explore our cards <span>→</span></a>
+                    <a href="{{ route('contact') }}" class="about-button about-button-secondary">Talk to our team</a>
+                </div>
+            </div>
+            <div class="about-hero-visual">
+                <div class="about-card-shape"></div>
+                <img class="about-card about-card-back" src="{{ asset('designs/wowcard-payroll-card-premium.png') }}" alt="Wowcard payroll card">
+                <img class="about-card about-card-front" src="{{ asset('designs/wowcard-happy-birthday-card.png') }}" alt="Wowcard birthday gift card">
+                <div class="about-float about-float-one"><i>✓</i><span><small>Made for Nigeria</small><strong>Flexible nationwide use</strong></span></div>
+                <div class="about-float about-float-two"><i>✦</i><span><small>Designed for choice</small><strong>Personal and practical</strong></span></div>
             </div>
         </div>
     </section>
 
-    <!-- History Section -->
-    <section style="background: linear-gradient(to right, #D8BFD8, #FFFFFF);" class="history-section">
-        <div class="auto-container">
-            <div class="description">
-
-                <div class="row">
-                    <div class="col-lg-6"><h4>Emerald Gift Card brand has a slogan of -<span>Freedom to choose your own gift,</span> Our aim is to provide the ultimate choice, convenience and flexibility in gifting through the use of gift cards to individuals whilst we proffer payment solutions to corporate clients through our wide range of corporate cards.
-                        We are the first creators of the market leading nationwide multi-store gift card which allows users of our gift cards to shop in the most comprehensive range of retail stores including home brands and leading western world brand names all over the Country (all 36 states).
-                        Emerald Card Solutions (ECS) is the company behind the Emerald Gift Card brand</h4>
-
-
-                        <h3 style="color: #ed6221;">The Features</h3>
-                        <ul>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Offers Chip and PIN security (EMV compliant).
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                The Verve Card is Naira Denominated.
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                You can request for Dollar Visa or Mastercard.
-                            </li>
-
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Cards can come in standard or custom designs.
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Cards can be co-branded with Verve/Visa/Mastercard
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Flexibility guaranteed as cards are accepted at thousands of stores, all Verve/Visa/MasterCard enabled ATM, POS and local merchant websites.
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Provides instant payment for goods and services.
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Cards are be reloadable.
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Cards have a maximum validity period of 2 years.
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Complete fulfilment service offering delivery direct to the recipient.
-
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Friendly customer service team available 6 days a week.
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                The widest choice for our customers as they will have thousands of retail outlets nationwide and online spending facility.
-                            </li>
-                            <li><span style="color:#ed6221" class="fa fa-credit-card"></span> &nbsp;
-                                Easy to check balance using  the ATM, our balance checker via the App, reloadable service, etc.
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-lg-6">
-
-                        <h3>What we do
-                        </h3>
-                        <div class="text">
-                            <ul>
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    Emerald Gift Card - A prepaid multi-store Verve/Visa/Mastercard branded card,
-                                    A prepaid gift card that lets consumers buy; what they want, where they want, without carrying cash. Emerald gift cards provide a way to tap into the financial mainstream, serving as an alternative to cash-based transactions. It offers a more convenient alternative to paper gift vouchers; it is safer than cash, and more flexible than single store cards. It comes in a form of a reloadable card that is not linked to an individual’s bank account.
-                                    So what’s behind this phenomenon? No surprises here, consumers want the simplicity and convenience that gift cards provide. Gift givers want to stop guessing and give a gift that everyone can appreciate and very importantly unbanked consumers want the benefits of a card.
-
-                                </li>
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    A nationwide multi-store branded Verve/Visa/Mastercard gift card that can be used in store, online and at ATM machines.
-                                </li>
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    They can be purchased & activated online, at selected gift card outlets and at selected partner locations, in shopping malls, through our designated corporate sales representatives, sales agents, website sales and through our call centre.
-
-                                </li>
-                               <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                The cards accepted at all ATM machines where Verve/Visa/ Mastercard are accepted.
-                               </li>
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    The gift cards are available in a wide range of custom designs such as; Happy Birthday, Congratulations, Thank You, Happy Valentine’s Day, Merry Christmas, New Home, New Baby, Happy Graduation, Barka de Salah, Happy Mother’s / Father’s Day, Happy Easter,  etc.
-                                </li>
-
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    Cards can be personalised with names, messages or company slogans
-                                </li>
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    The corporate cards are also available in a wide range of varieties such as; Office expense, Fuel cards, Payroll cards, Staff appreciation cards, Customer appreciation cards, Cooperative cards, Retail store cards, etc.
-                                </li>
-                                <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                                    Cards can be Cobranded with company’s logo although minimum card order of 200 applies
-                                </li>
-
-
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
+    <section class="about-strip">
+        <div class="about-container">
+            <p>One platform, many possibilities</p>
+            <div><span>Thoughtful gifting</span><span>Team rewards</span><span>Everyday spending</span><span>Business control</span></div>
         </div>
     </section>
 
-    <!-- Funfact Section -->
-    <section class="funfacts-section-two style-two" style="background-image: url({{asset('frontend/images/background/bg-12.jpg')}});">
-        <div class="auto-container">
-
-            <div class="outer-box">
-                <div class="funfact-wrapper row">
-                    <!--Column-->
-                    <div class="col-lg-6 counter-block-two wow fadeInUp" data-wow-delay="300ms">
-                        <div class="inner-box">
-                            <div class="count-box">
-                                <span class="affix">Our Mission</span>
-                            </div>
-                            <div class="text">To creatively offer a wide range of payment cards that meets the needs of individuals and businesses which will in turn; encourage the use electronic payments, promote financial inclusion and further reduce the risk of carrying cash to the benefit of all Nigerians.</div>
-                        </div>
-                        <div style="margin-top: 40px;" class="inner-box">
-                            <div class="count-box">
-                                <span class="affix">Our Vision</span>
-                            </div>
-                            <div class="text">To be the leading provider of gift and corporate cards in Nigeria.</div>
-                        </div>
-                    </div>
-                    <!--Column-->
-                    <div class="col-lg-6 counter-block-two wow fadeInUp" data-wow-delay="600ms">
-                        <div  class="inner-box">
-                            <div class="count-box">
-                                <span class="affix">Benefits</span>
-                            </div>
-                            <div class="text">
-                                <ul>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Takes away the need to carry cash around.
-
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        The recipient of the gift card will have a seemingly endless variety of stores to spend their gift card as card can be used anywhere verve is accepted.
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        You don’t have to worry about picking the right gift for the recipient, likewise the recipient of the card will have the freedom to buy the gift of their choice.
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Increased convenience - saving time and costs associated with looking for the perfect gift for a friend.
-
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Enables online shopping without the fear of your bank account being targeted by online fraudsters i.e. risk is limited to the amount on the card.
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Access to ATMs nationwide for pin change.
-
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        If lost or stolen, cards can be blocked and replaced when registered.
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        No hidden costs – all costs are disclosed upfront to the customer.
-
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        No monthly maintenance costs or charges for non-usage of card.
-
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Guaranteed rewards / discounts and offers via our rewards / loyalty scheme.
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        1st class customer services - dedicated staff for order processing and customer care handling.
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Occasion-specific options available .
-                                    </li>
-                                    <li><span style="color:#ed6221" class="fa fa-check"></span> &nbsp;
-                                        Flexible and easy registration and card activation.
-                                    </li>
-
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
+    <section class="about-story">
+        <div class="about-container about-story-grid">
+            <div class="about-story-heading">
+                <div class="about-kicker">Our story</div>
+                <h2>Choice is what turns a card into a better experience.</h2>
+            </div>
+            <div class="about-story-copy">
+                <p>Finding the right gift should feel joyful, not stressful. Managing business payments should feel clear, not complicated. Wowcard brings both ideas together through prepaid cards designed around real people and real needs.</p>
+                <p>Our cards help gift-givers stop guessing, give recipients the freedom to choose, and provide organisations with practical alternatives to cash for payroll support, incentives, office expenses, fuel, and customer appreciation.</p>
+                <div class="about-story-signoff"><img src="{{ asset('assets/logo.png') }}" alt="Wowcard"><span><strong>Freedom to choose.</strong><small>That is the idea behind every Wowcard.</small></span></div>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us Section -->
-    <section style="background: linear-gradient(to right, #D8BFD8, lightsalmon, #FFFFFF);" class="whychoose-us-section">
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h1>Our Core Values – (SPICE)</h1>
-                        <div class="text"></div>
-                    </div>
-
-                   <ul>
-                    <li><strong>Service</strong>
-                        We believe that you can’t live a successful life unless you serve others to the best of your ability and treat each person with the same love, respect, kindness and courtesy that you’d expect when somebody serves you.
-
-                    </li>
-                    <li><strong>Persistence</strong>
-                        A person only fails if they decide to give up. But a person who persists and has the resilience to bounce back when the going gets tough is a person of courage, character and purpose. We believe that persistence is one of the most important ingredients needed in helping to turn your life work and this organisation into a masterpiece.
-                    </li>
-                    <li><strong>Integrity</strong> A person of integrity is one who practises and speaks the truth at all times. Integrity means you keep the promises you make; which include the promises that you make to yourself and the promises you make to the customers.</li>
-                    <li><strong>Creativity</strong> Creativity they say is the act of turning new and imaginative ideas into reality. We will always strive to remain creative by generating fresh solutions and creating new products, processes and services for the changing market. </li>
-                    <li><strong>Excellence</strong> We will ensure we build the highest degree of quality into everything we do.</li>
-                   </ul>
-                    <div class="link-btn"><a href="{{url('/contact')}}" class="theme-btn btn-style-one"><span>Let's Start</span></a></div>
+    <section class="about-video">
+        <div class="about-container">
+            <div class="about-video-heading">
+                <div>
+                    <div class="about-kicker">Our story in motion</div>
+                    <h2>See what choice looks like.</h2>
                 </div>
-                <div class="col-lg-6">
-                    <div class="image-block">
-                        <img src="{{asset('frontend/images/d/Expense.png')}}" alt="">
-                        <div class="contact-info-two">
-                            <h5>You want to know about us</h5>
-                            <div class="icon-box"><span class="flaticon-phone-1"></span></div>
-                            <div class="phone-number"><a href="tel:+2348084719407">08084719407</a></div>
-                        </div>
-                        <div>
-                            <video poster="{{asset('frontend/images/c/Travel Allowance.png')}}" height="200px" width="300px" src="{{asset('frontend/images/video1.mp4')}}" autoplay controls></video>
-                        </div>
-                        <div class="logo-box">
-                            <div class="image wow zoomIn" data-wow-delay="500ms"><img src="{{asset('frontend/images/logo.png')}}" alt=""></div>
-                    </div>
-
-                    </div>
-                </div>
+                <p>A closer look at the ideas, products, and people behind the Wowcard experience.</p>
+            </div>
+            <div class="about-video-frame">
+                <video controls playsinline preload="metadata" poster="{{ asset('frontend/images/c/Travel Allowance.png') }}">
+                    <source src="{{ asset('frontend/images/video1.mp4') }}" type="video/mp4">
+                    Your browser does not support embedded video.
+                </video>
+                <div class="about-video-note"><span>▶</span><div><strong>Meet Wowcard</strong><small>Giving people the freedom to choose</small></div></div>
             </div>
         </div>
     </section>
 
-    <section class="whychoose-us-section1">
-        <h1 class="text-center" style="color:#ed6221; padding: 30px 1;">Emerald Products</h1>
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h3>Emerald Gift Cards </h3>
-                        <div class="text">
-                            Emerald Gift Card is a prepaid payment card issued in partnership with Verve, Nigeria. Emerald Gift Card is available to customers instantly to cater to all their various payment needs. It is denominated in Naira.
-
-                        </div>
-                        <div class="text">
-                            It is accepted nationwide as a means of payment for goods and services at thousands of locations and numerous ATMs around the country. The Emerald Gift Card is not linked to your current or savings account, the funds on your card sits in virtual account with all card transactions directed online real-time to this virtual account. The transactions you carry out are limited to whatever amount you have pre-loaded on the card. Emerald Gift Card comes beautifully packaged and can be used for payments anywhere a POS is available, online and for other non cash transactions at the ATM.
-                        </div>
-                    </div>
-
-                   <ul>
-                    <h6>Benefits</h6>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                         Acceptance for Payment – The Emerald Gift Card can be used to pay for goods and services at thousands of merchant locations nationwide (restaurants, hotels, leisure centres, supermarkets, etc) all over the country.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        No charges for Online or POS Terminal Transactions
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        It is a reloadable so you can use it over and over again.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Your card is not connected to any of your bank accounts so the amount of your card will not affect the balance on your normal current or savings account.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Specific discounts and privileges are available at local merchant outlets in Nigeria via our rewards programme.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Social Responsibility - By using the Emerald Gift Card which embraces the cashless policy and promotes the use of electronic payments, you are being socially responsible and doing your community and nation a service.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        You are able to give your friends, family and loved ones a gift of choice! A gift they will truly appreciate. Think about it, who doesn’t want more money.
-                    </li>
-
-                   </ul>
-                    <div class="link-btn"><a href="{{ config('app.appstore_url') }}" target="_blank" rel="noopener" class="theme-btn btn-style-one"><span>Buy Card</span></a></div>
-                </div>
-                <div class="col-lg-6">
-                    <div style="margin-top: 150px;" class="image-block">
-                        <img src="{{asset('frontend/images/d/Staff Appreciation.png')}}" alt="">
-                    </div>
-                </div>
-            </div>
+    <section class="about-purpose">
+        <div class="about-container about-purpose-grid">
+            <article>
+                <span>01 / Mission</span>
+                <h2>Make modern card payments useful to more people.</h2>
+                <p>We create thoughtful payment-card solutions for individuals and organisations—encouraging electronic payments, supporting financial inclusion, and reducing the risks and friction of carrying cash.</p>
+            </article>
+            <article>
+                <span>02 / Vision</span>
+                <h2>Become Nigeria’s most trusted card for giving and purpose-led spending.</h2>
+                <p>We want every Wowcard experience to feel easy, flexible, dependable, and genuinely useful—whether it marks a celebration or solves a business need.</p>
+            </article>
         </div>
     </section>
-    <section style="    background: linear-gradient(to right, #D8BFD8,  #FFFFFF); /* Adjust the gradient direction and colors as needed */
-" class="whychoose-us-section">
-        <!-- <h1 class="text-center" style="color:#ed6221; padding: 30px 1;">Emerald Products</h1> -->
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h3>Emerald Payroll Card </h3>
-                        <div class="text">
-                            Emerald Payroll Card is a prepaid Naira denominated card issued in partnership with Verve Nigeria. It is denominated in Naira, cash enabled so ATM withdrawals are allowed on this card can be used for payments online and anywhere a POS is available.  The Emerald Payroll Card like other prepaid cards is linked to a virtual account, with all card transactions directed online real-time to a virtual account.
-                            The Emerald Payroll Card provides corporate organizations with a more effective way of streamlining processes associated with salary payments to their casual/temporary workers. It provides a faster and safer way for casual staff to receive their wages /salaries. This is also very suitable to organizations that have a high number of temporary / casual workers and do not want to be saddled with the responsibility of opening banks accounts for all these workers as they come and go every month.
 
-                        </div>
-                    </div>
-
-                   <ul>
-                    <h6>Benefits</h6>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Access to cash - gives the beneficiary 24-hour access to their salary / funds from all ATMs in Nigeria.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Acceptance for payment - The Emerald Payroll Card can be used to pay for goods and services at Point of Sale (POS) terminals and thousands of  locations nationwide (restaurants, hotels, leisure centres, supermarkets, etc) all over the country.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Saves management time - It provides a more effective way of streamlining the payment processes associated with salary payments to casual/temporary workers.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Personalisation – The company name and cardholder name can be printed on the card.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Corporate Social Responsibility – By embracing the Emerald payroll card, you are support the CBN’s cashless policy because your staff are indirectly encouraged to use the Automated Teller Machines rather than collecting and carrying around cash payments. Your staff will also be exposed to the option of using electronic means of payments such as POS transactions.
-
-                    </li>
-
-
-                   </ul>
-                    <div class="link-btn"><a href="{{ config('app.appstore_url') }}" target="_blank" rel="noopener" class="theme-btn btn-style-one"><span>Buy Card</span></a></div>
-                </div>
-                <div class="col-lg-6">
-                    <div style="margin-top: 150px;" class="image-block">
-                        <img src="{{asset('frontend/images/d/Payroll2.png')}}" alt="">
-                    </div>
-                </div>
+    <section class="about-solutions">
+        <div class="about-container">
+            <div class="about-heading">
+                <div><div class="about-kicker">What we make possible</div><h2>Cards designed around real life.</h2></div>
+                <p>From a birthday surprise to better control over operational spending, each solution begins with a clear purpose.</p>
+            </div>
+            <div class="about-solution-grid">
+                <a href="{{ route('shop.index') }}" class="about-solution about-solution-featured">
+                    <span>For people</span>
+                    <h3>Gift cards</h3>
+                    <p>Occasion-ready cards that feel personal while giving the recipient freedom to choose what they truly want.</p>
+                    <img src="{{ asset('designs/wowcard-just-for-you-card.png') }}" alt="Wowcard gift card">
+                    <b>Find a gift card →</b>
+                </a>
+                <a href="{{ route('product') }}" class="about-solution">
+                    <span>For everyday needs</span>
+                    <div class="about-solution-icon">↗</div>
+                    <h3>Prepaid cards</h3>
+                    <p>Load a defined amount and spend with greater control at supported POS terminals, online, or through available card channels.</p>
+                    <b>Explore prepaid cards →</b>
+                </a>
+                <a href="{{ route('product') }}" class="about-solution about-solution-dark">
+                    <span>For organisations</span>
+                    <div class="about-solution-icon">◎</div>
+                    <h3>Corporate cards</h3>
+                    <p>Practical options for payroll support, office expenses, fuel, staff incentives, and customer appreciation.</p>
+                    <b>See business solutions →</b>
+                </a>
             </div>
         </div>
     </section>
 
-    <section class="whychoose-us-section1">
-        <!-- <h1 class="text-center" style="color:#ed6221; padding: 30px 1;">Emerald Products</h1> -->
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h3>Emerald Office Expense Cards </h3>
-                        <div class="text">
-                            Emerald Office Expense Card is a prepaid Naira denominated card for corporate organizations issued in partnership with Verve Nigeria. It is linked to a virtual account, with all card transactions directed online real-time to this virtual account.
-                            The Emerald Office Expense Cards provides a faster and safer way for company administrative staff to pay for office expenses such as stationeries, groceries, cleaning supplies and other petty cash needs. This is very suitable to organizations that currently handle a lot of petty cash in various departments within the organisation. Each team/department can now have a set amount put on their office expense card for them to use when the needs arises.  This way your staff will not be saddled with the administrative issue of mishandling of cash or irregularities of expense claims from other colleagues.
-                            By using the Emerald Office Expense Card, your admin staff will not need to handle cash. The prefunded Emerald Office Expense Card will be used for payment at the various stores and the receipt issued at the store will simply be submitted to management for reconciliation. Even if the receipt is missing or lost you will be able to track all the transaction done on the card from the monthly statement you’ll receive from us.  Organizations will, no doubt have greater control of their office expenses by effectively managing costs associated with office purchases.
-
-
-                        </div>
-                    </div>
-
-                   <ul>
-                    <h6>Benefits</h6>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Prevents Cash Theft – ATM / Cash withdrawals are not allowed with this card. It is mainly to be used for POS type of payments at various stores.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Easy Reconciliation - Statement showing transactions for any particular period can be issue to our customers on request.
-
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Prevents Petty Theft – as no cash in involved
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Saves Management Time – since the process of making small office purchases is now streamlined
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Greater Control - Organizations can now effectively manage their release of petty cash expenses by effectively managing costs associated with small or impromptu office purchases.
-
-
-                    </li>
-
-
-                   </ul>
-                    <div class="link-btn"><a href="{{ config('app.appstore_url') }}" target="_blank" rel="noopener" class="theme-btn btn-style-one"><span>Buy Card</span></a></div>
-                </div>
-                <div class="col-lg-6">
-                    <div style="margin-top: 150px;" class="image-block">
-                        <img src="{{asset('frontend/images/d/Expense.png')}}" alt="">
-                    </div>
-                </div>
+    <section class="about-features">
+        <div class="about-container about-features-grid">
+            <div class="about-feature-intro">
+                <div class="about-kicker">Built to be useful</div>
+                <h2>A better alternative to cash and one-store vouchers.</h2>
+                <p>Wowcard combines everyday flexibility with the boundaries and visibility of a prefunded card.</p>
+                <a href="{{ route('contact') }}">Ask us about the right solution <span>→</span></a>
             </div>
-        </div>
-    </section>
-    <section style="background: linear-gradient(to left, lightsalmon, #FFFFFF);" class="whychoose-us-section">
-        <!-- <h1 class="text-center" style="color:#ed6221; padding: 30px 1;">Emerald Products</h1> -->
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h3>Emerald Fuel Cards  </h3>
-                        <div class="text">
-                            Emerald Fuel Card is a prepaid Naira denominated card for corporate organizations issued in partnership with Verve Nigeria. It is linked to a virtual account, with all card transactions directed online real-time to this virtual account.
-                            The Emerald Fuel Cards provides a faster and safer way for company drivers to pay for fuel bought for company vehicles. This is very suitable to organizations that have staff buses and vehicles and do not want to be saddled with the administrative issue of mishandling of cash or irregularities of expense claims from drivers of those vehicles.
-                            By using the Emerald Fuel Card, the drivers of company vehicles will not need to handle cash. The prefunded Emerald Fuel Card will be used for payment at the various petrol stations and the receipt issued at the petrol station will simply be submitted to management for reconciliation. Organizations will, no doubt have greater control of their fleet expenses by effectively managing costs associated with fuel purchase.
-
-                        </div>
-                    </div>
-
-                   <ul>
-                    <h6>Benefits</h6>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Prevents Cash Theft – ATM / Cash withdrawals are not allowed with this card. It is mainly to be used for POS type of payments at the petrol station. Petty theft is completely eliminated as no cash is involved.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Acceptance for Payment - It is designed for purchase of Fuel at filling stations in Nigeria.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Easy Reconciliation - Statement showing transactions for any particular period can be issue to our customers on request.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Prevents Petty Theft – as no cash in involved.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Saves Management Time – since the process of fuel buying is now streamlined
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Greater Control - Organizations can now effectively manage their fleet expenses by effectively managing costs associated with fuel purchase.
-                    </li>
-
-
-                   </ul>
-                    <div class="link-btn"><a href="{{ config('app.appstore_url') }}" target="_blank" rel="noopener" class="theme-btn btn-style-one"><span>Buy Card</span></a></div>
-                </div>
-                <div class="col-lg-6">
-                    <div style="margin-top: 150px;" class="image-block">
-                        <img src="{{asset('frontend/images/d/Fuel2.png')}}" alt="">
-                    </div>
-                </div>
+            <div class="about-feature-list">
+                <article><i>01</i><div><h3>Flexible spending</h3><p>Designed for use across supported payment channels and merchant locations.</p></div></article>
+                <article><i>02</i><div><h3>Safer than carrying cash</h3><p>Spend only the amount loaded on the card, with card-support options if it is misplaced.</p></div></article>
+                <article><i>03</i><div><h3>Personal or co-branded</h3><p>Choose occasion-specific designs, personalisation, or corporate branding for eligible orders.</p></div></article>
+                <article><i>04</i><div><h3>Clearer business control</h3><p>Give teams defined spending power and improve visibility over operational payments.</p></div></article>
+                <article><i>05</i><div><h3>Convenient fulfilment</h3><p>Order cards for delivery to you or directly to the person receiving the gift.</p></div></article>
+                <article><i>06</i><div><h3>Human support</h3><p>Get help from a local team that understands personal and business card needs.</p></div></article>
             </div>
         </div>
     </section>
 
-    <section class="whychoose-us-section1">
-        <!-- <h1 class="text-center" style="color:#ed6221; padding: 30px 1;">Emerald Products</h1> -->
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h3>Emerald Staff  Incentive Cards
-                        </h3>
-                        <div class="text">
-                            Gift cards are a cornerstone of most corporate incentives and reward programs. Many organizations incentivise their staff when they have a special occasion or when they have performed exceptionally well e.g. Employee of the Month/ Year, Sales Person of the Month, etc. Your organisation can now present an incentive that staff will really appreciate because of the choice it gives them to actually purchase their own gift. When staff members are given gifts they already have or gifts they don’t really need, they are not really motivated to perform better next time.
-                            It is also almost impossible for a manager or the HR personnel in charge of incentives to really know the sort of gift a particular staff will appreciate, therefore this saves your management the time it takes to plan on the right type of incentive to get that high performing employee.  Organizations can now give an individual or even a team or department an incentive they will really appreciate because they have the ‘choice’ to determine what they want to buy for themselves.
-
-                        </div>
-                    </div>
-
-                    <div class="link-btn"><a href="{{ config('app.appstore_url') }}" target="_blank" rel="noopener" class="theme-btn btn-style-one"><span>Buy Card</span></a></div>
-                </div>
-                <div class="col-lg-6">
-                    <div style="margin-top: 100px;" class="image-block">
-                        <img src="{{asset('frontend/images/d/Staff Appreciation.png')}}" alt="">
-                    </div>
-                </div>
+    <section class="about-values">
+        <div class="about-container">
+            <div class="about-heading">
+                <div><div class="about-kicker about-kicker-light">How we work</div><h2>The values behind every Wowcard.</h2></div>
+                <p>SPICE is the standard we use to make decisions, serve customers, and keep improving.</p>
+            </div>
+            <div class="about-values-grid">
+                <article><span>S</span><h3>Service</h3><p>We put people first and treat every customer with care, respect, and attention.</p></article>
+                <article><span>P</span><h3>Persistence</h3><p>We stay resourceful and keep moving until the right solution is found.</p></article>
+                <article><span>I</span><h3>Integrity</h3><p>We communicate honestly, keep our promises, and take responsibility.</p></article>
+                <article><span>C</span><h3>Creativity</h3><p>We turn changing needs into useful new card products and experiences.</p></article>
+                <article><span>E</span><h3>Excellence</h3><p>We care about quality in every card, interaction, and detail.</p></article>
             </div>
         </div>
     </section>
-    <section style="background: linear-gradient(to right, #D8BFD8,  #FAE6FA, #FFFFFF);" class="whychoose-us-section">
-        <!-- <h1 class="text-center" style="color:#ed6221; padding: 30px 1;">Emerald Products</h1> -->
-        <div class="auto-container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <h3>Emerald Customer Appreciation Cards</h3>
-                        <div class="text">
-                            Gift cards are also a cornerstone for client/customer appreciation programs. Organizations can say thank you to individuals or corporate clients by giving them a gift card. Traditionally, most organizations tend to say thank you to customers for their patronage at the end of the year / during the Christmas holidays. This is an ideal time to give your customers an Emerald Co-branded gift card which has your company logo and name or website proudly printed on it.
-                            The beauty of the co-branded gift card is that it serves as a mini-billboard for your organisation in that when recipients use their card, other potential customers are exposed to your brand. These mini billboards can also communication a wealth of information, drive traffic to your website and perhaps even influence customer spending behaviours towards your business.
-                        </div>
-                    </div>
 
-                   <ul>
-                    <h6>Benefits</h6>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Free Advertising for organisation – Your Co-branded Gift Card gift cards serves as a mini bill board which will attract more customers to your organisation.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Sustainability -You can boast of a gift that can be used over and over again. Your organisation can be certain that they have given a gift that the customer or staff will not just consume on a one-off basis but a gift they will use several other times until its validity expires.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Portable – You can be rest assured that the gift you have given a customer or staff will be carried about everywhere they go with no hassle.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Encourages Repeat Business – Each time a customer goes shopping with the gift card you have given them, they are constantly being reminded about your business.
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Encourages Staff  Performance– When other members of staff see the type of reward given to a colleague that has performed well, they are motivated to put in extra effort so they can have such reward. We all know everybody wants more money.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        Acceptance for Payment – Your Co-branded Gift Card can be used to pay for goods and services at thousands of merchant locations nationwide (restaurants, hotels, leisure centres, supermarkets, etc) all over the country.
-
-                    </li>
-                    <li><span style="color:#ed6221" class="fa fa-list"></span> &nbsp;
-                        No charges for Online or POS Terminal Transactions
-
-                    </li>
-
-
-                   </ul>
-                    <div class="link-btn"><a href="{{ config('app.appstore_url') }}" target="_blank" rel="noopener" class="theme-btn btn-style-one"><span>Buy Card</span></a></div>
-                </div>
-                <div class="col-lg-6">
-                    <div style="margin-top: 150px;" class="image-block">
-                        <img src="{{asset('frontend/images/c/Just for You.png')}}" alt="">
-                    </div>
-                </div>
+    <section class="about-final">
+        <div class="about-container about-final-inner">
+            <div><div class="about-kicker about-kicker-light">Make the next moment count</div><h2>Find the Wowcard that fits your purpose.</h2></div>
+            <div class="about-actions">
+                <a href="{{ route('shop.index') }}" class="about-button about-button-white">Choose a card <span>→</span></a>
+                <a href="{{ route('contact') }}" class="about-button about-button-outline">Contact us</a>
             </div>
         </div>
-    </section
+    </section>
+</main>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+    :root { --ab-ink:#21142f; --ab-purple:#60269e; --ab-orange:#ff5f15; --ab-lilac:#eadcff; --ab-cream:#faf7ff; --ab-line:#e8dff1; }
+    .wow-about { overflow:hidden; color:var(--ab-ink); background:#fff; font-family:'DM Sans',sans-serif; }
+    .wow-about *,.wow-about *:before,.wow-about *:after { box-sizing:border-box; }
+    .about-container { width:min(1180px,calc(100% - 48px)); margin:0 auto; }
+    .wow-about h1,.wow-about h2,.wow-about h3 { margin:0; color:inherit; font-family:'Manrope',sans-serif; letter-spacing:-.045em; }
+    .wow-about p { margin:0; }
+    body:has(.wow-about) .main-header .header-upper { background:var(--ab-cream); border-bottom:1px solid rgba(33,20,47,.08); }
+    body:has(.wow-about) .main-header .header-upper .wrapper-box { min-height:86px; }
+    body:has(.wow-about) .main-header .header-upper .nav-outer:before { display:none; }
+    body:has(.wow-about) .main-menu .navigation>li>a { color:var(--ab-ink); font-family:'DM Sans',sans-serif; font-size:14px; font-weight:600; text-transform:none; letter-spacing:0; }
+    .about-eyebrow,.about-kicker { color:var(--ab-purple); font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+    .about-eyebrow { display:flex; align-items:center; gap:11px; margin-bottom:25px; }
+    .about-eyebrow span { width:8px; height:8px; border-radius:50%; background:var(--ab-orange); box-shadow:0 0 0 5px rgba(255,95,21,.14); }
+    .about-kicker { margin-bottom:18px; }
+    .about-kicker-light { color:#dec4f5; }
+    .about-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:36px; }
+    .about-button { min-height:56px; display:inline-flex; align-items:center; justify-content:center; gap:24px; padding:0 25px; border-radius:12px; font-size:14px; font-weight:700; transition:.25s ease; }
+    .about-button:hover { transform:translateY(-2px); }
+    .about-button-primary { color:#fff; background:var(--ab-purple); box-shadow:0 15px 35px rgba(96,38,158,.22); }
+    .about-button-primary:hover { color:#fff; background:#4d1d82; }
+    .about-button-secondary { color:var(--ab-ink); border:1px solid #d9cde5; background:rgba(255,255,255,.55); }
+    .about-button-secondary:hover { color:var(--ab-purple); border-color:var(--ab-purple); }
+
+    .about-hero { position:relative; padding:92px 0 82px; background:var(--ab-cream); isolation:isolate; }
+    .about-hero-grid { min-height:585px; display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:70px; }
+    .about-hero h1 { max-width:720px; font-size:clamp(54px,5.8vw,80px); font-weight:700; line-height:1.01; }
+    .about-hero h1 em { color:var(--ab-purple); font-style:normal; }
+    .about-hero-copy>p { max-width:620px; margin-top:28px; color:#685c71; font-size:18px; line-height:1.75; }
+    .about-hero-visual { position:relative; height:550px; }
+    .about-card-shape { position:absolute; width:430px; height:430px; right:15px; top:55px; border-radius:50%; background:linear-gradient(145deg,#eadcff,#c49ae9); }
+    .about-card { position:absolute; width:385px; border-radius:20px; filter:drop-shadow(0 28px 32px rgba(33,20,47,.22)); }
+    .about-card-back { top:65px; right:70px; transform:rotate(7deg); }
+    .about-card-front { top:220px; right:0; z-index:2; transform:rotate(-5deg); }
+    .about-float { position:absolute; z-index:3; display:flex; align-items:center; gap:11px; padding:13px 15px; border:1px solid rgba(255,255,255,.8); border-radius:14px; background:rgba(255,255,255,.94); box-shadow:0 15px 30px rgba(33,20,47,.13); }
+    .about-float-one { top:28px; right:-20px; }
+    .about-float-two { left:-20px; bottom:25px; }
+    .about-float i { width:34px; height:34px; display:grid; place-items:center; border-radius:10px; color:#fff; background:var(--ab-purple); font-size:11px; font-style:normal; }
+    .about-float-two i { background:var(--ab-orange); }
+    .about-float strong,.about-float small { display:block; }
+    .about-float small { margin-bottom:2px; color:#8d8294; font-size:8px; }
+    .about-float strong { font-size:10px; }
+    .about-orb { position:absolute; z-index:-1; border-radius:50%; }
+    .about-orb-one { width:145px; height:145px; left:-78px; top:75px; border:36px solid rgba(255,95,21,.09); }
+    .about-orb-two { width:95px; height:95px; right:38%; bottom:-48px; background:rgba(234,220,255,.85); }
+
+    .about-strip { color:#fff; background:var(--ab-ink); }
+    .about-strip .about-container { min-height:105px; display:flex; align-items:center; justify-content:space-between; gap:50px; }
+    .about-strip p { font-family:'Manrope'; font-size:16px; font-weight:700; }
+    .about-strip div div { flex:1; display:flex; justify-content:flex-end; gap:38px; color:#cec4d5; font-size:11px; }
+    .about-strip span:before { content:'✦'; margin-right:8px; color:var(--ab-orange); font-size:7px; }
+
+    .about-story { padding:120px 0; }
+    .about-story-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:125px; }
+    .about-story-heading h2,.about-heading h2,.about-feature-intro h2 { font-size:clamp(38px,4.2vw,58px); line-height:1.08; }
+    .about-story-copy>p { margin-bottom:22px; color:#64596c; font-size:17px; line-height:1.85; }
+    .about-story-signoff { display:flex; align-items:center; gap:18px; margin-top:38px; padding-top:28px; border-top:1px solid var(--ab-line); }
+    .about-story-signoff img { width:82px; height:50px; object-fit:contain; }
+    .about-story-signoff strong,.about-story-signoff small { display:block; }
+    .about-story-signoff strong { font-size:13px; }
+    .about-story-signoff small { margin-top:3px; color:#8b8191; font-size:10px; }
+
+    .about-video { padding:0 0 120px; }
+    .about-video-heading { display:grid; grid-template-columns:1fr .55fr; align-items:end; gap:80px; margin-bottom:38px; }
+    .about-video-heading h2 { font-size:clamp(38px,4.2vw,58px); line-height:1.08; }
+    .about-video-heading>p { padding-bottom:5px; color:#706578; font-size:15px; line-height:1.75; }
+    .about-video-frame { position:relative; overflow:hidden; border-radius:28px; background:var(--ab-ink); box-shadow:0 28px 65px rgba(33,20,47,.16); }
+    .about-video-frame video { width:100%; max-height:650px; display:block; object-fit:cover; background:var(--ab-ink); }
+    .about-video-note { position:absolute; left:24px; bottom:24px; display:flex; align-items:center; gap:12px; padding:13px 17px; border:1px solid rgba(255,255,255,.25); border-radius:14px; color:#fff; background:rgba(33,20,47,.82); backdrop-filter:blur(12px); pointer-events:none; }
+    .about-video-note>span { width:34px; height:34px; display:grid; place-items:center; border-radius:50%; background:var(--ab-orange); font-size:10px; }
+    .about-video-note strong,.about-video-note small { display:block; }
+    .about-video-note strong { font-size:11px; }
+    .about-video-note small { margin-top:2px; color:#d8cedf; font-size:8px; }
+
+    .about-purpose { padding:100px 0; color:#fff; background:var(--ab-purple); }
+    .about-purpose-grid { display:grid; grid-template-columns:1fr 1fr; gap:0; }
+    .about-purpose article { padding:25px 70px; }
+    .about-purpose article:first-child { padding-left:0; border-right:1px solid rgba(255,255,255,.2); }
+    .about-purpose article:last-child { padding-right:0; }
+    .about-purpose span { color:#dfc7f5; font-size:9px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; }
+    .about-purpose h2 { margin:19px 0; font-size:35px; line-height:1.18; }
+    .about-purpose p { color:#e3d8ec; font-size:14px; line-height:1.75; }
+
+    .about-solutions { padding:120px 0; }
+    .about-heading { display:grid; grid-template-columns:1.1fr .7fr; align-items:end; gap:90px; margin-bottom:52px; }
+    .about-heading>p { padding-bottom:5px; color:#6e6376; font-size:15px; line-height:1.75; }
+    .about-solution-grid { display:grid; grid-template-columns:1.25fr .875fr .875fr; gap:18px; }
+    .about-solution { position:relative; min-height:440px; display:flex; flex-direction:column; padding:34px; overflow:hidden; border:1px solid var(--ab-line); border-radius:22px; color:var(--ab-ink); background:#fbf9fd; transition:.3s ease; }
+    .about-solution:hover { transform:translateY(-5px); color:var(--ab-ink); box-shadow:0 22px 45px rgba(33,20,47,.09); }
+    .about-solution-featured { color:#fff; background:var(--ab-purple); border:0; }
+    .about-solution-dark { color:#fff; background:var(--ab-ink); border:0; }
+    .about-solution-featured:hover,.about-solution-dark:hover { color:#fff; }
+    .about-solution>span { color:#908497; font-size:9px; font-weight:700; letter-spacing:.11em; text-transform:uppercase; }
+    .about-solution-featured>span,.about-solution-dark>span { color:#d8c6e6; }
+    .about-solution h3 { margin:22px 0 14px; font-size:30px; }
+    .about-solution p { color:#6f6477; font-size:13px; line-height:1.7; }
+    .about-solution-featured p,.about-solution-dark p { max-width:270px; color:rgba(255,255,255,.7); }
+    .about-solution img { position:absolute; width:290px; right:-40px; bottom:46px; transform:rotate(-8deg); filter:drop-shadow(0 18px 22px rgba(0,0,0,.24)); }
+    .about-solution b { position:relative; z-index:2; margin-top:auto; font-size:11px; }
+    .about-solution-icon { width:48px; height:48px; display:grid; place-items:center; margin:45px 0 15px; border-radius:50%; color:var(--ab-purple); background:var(--ab-lilac); font-size:20px; }
+    .about-solution-dark .about-solution-icon { color:var(--ab-orange); background:rgba(255,255,255,.1); }
+
+    .about-features { padding:110px 0; background:var(--ab-cream); }
+    .about-features-grid { display:grid; grid-template-columns:.75fr 1.25fr; align-items:start; gap:110px; }
+    .about-feature-intro { position:sticky; top:120px; }
+    .about-feature-intro>p { margin-top:25px; color:#716678; font-size:15px; line-height:1.75; }
+    .about-feature-intro>a { display:inline-flex; gap:30px; margin-top:30px; padding-bottom:5px; border-bottom:1px solid var(--ab-purple); color:var(--ab-purple); font-size:11px; font-weight:700; }
+    .about-feature-list { display:grid; grid-template-columns:1fr 1fr; }
+    .about-feature-list article { min-height:190px; display:grid; grid-template-columns:35px 1fr; gap:14px; padding:30px 25px; border-top:1px solid #ddd3e5; }
+    .about-feature-list article:nth-child(odd) { border-right:1px solid #ddd3e5; padding-left:0; }
+    .about-feature-list i { color:#9b8ea4; font-size:9px; font-style:normal; }
+    .about-feature-list h3 { margin-bottom:10px; font-size:20px; letter-spacing:-.025em; }
+    .about-feature-list p { color:#756a7d; font-size:12px; line-height:1.65; }
+
+    .about-values { padding:110px 0 120px; color:#fff; background:var(--ab-ink); }
+    .about-values .about-heading>p { color:#cfc5d5; }
+    .about-values-grid { display:grid; grid-template-columns:repeat(5,1fr); border-top:1px solid rgba(255,255,255,.16); }
+    .about-values-grid article { min-height:300px; padding:30px 25px; border-right:1px solid rgba(255,255,255,.16); }
+    .about-values-grid article:last-child { border-right:0; }
+    .about-values-grid span { width:42px; height:42px; display:grid; place-items:center; border-radius:50%; color:var(--ab-orange); background:rgba(255,255,255,.1); font-family:'Manrope'; font-weight:800; }
+    .about-values-grid h3 { margin:75px 0 13px; font-size:22px; letter-spacing:-.025em; }
+    .about-values-grid p { color:#c7bdcd; font-size:11px; line-height:1.7; }
+
+    .about-final { padding:90px 0; color:#fff; background:var(--ab-purple); }
+    .about-final-inner { display:flex; align-items:center; justify-content:space-between; gap:50px; }
+    .about-final h2 { max-width:700px; font-size:clamp(38px,4vw,56px); line-height:1.08; }
+    .about-final .about-actions { flex-shrink:0; margin-top:0; }
+    .about-button-white { color:var(--ab-purple); background:#fff; }
+    .about-button-white:hover { color:var(--ab-purple); }
+    .about-button-outline { color:#fff; border:1px solid rgba(255,255,255,.5); }
+    .about-button-outline:hover { color:#fff; border-color:#fff; }
+
+    @media(max-width:991px) {
+        .about-hero-grid { grid-template-columns:1fr; gap:25px; }
+        .about-hero-visual { width:min(560px,100%); margin:auto; }
+        .about-story-grid { gap:60px; }
+        .about-solution-grid { grid-template-columns:1fr 1fr; }
+        .about-solution-featured { grid-column:1/-1; }
+        .about-features-grid { grid-template-columns:1fr; gap:60px; }
+        .about-feature-intro { position:static; }
+        .about-values-grid { grid-template-columns:repeat(3,1fr); }
+        .about-values-grid article { border-bottom:1px solid rgba(255,255,255,.16); }
+        .about-final-inner { align-items:flex-start; flex-direction:column; }
+    }
+    @media(max-width:767px) {
+        .about-container { width:min(100% - 32px,1180px); }
+        .about-hero { padding:65px 0 55px; }
+        .about-hero h1 { font-size:47px; }
+        .about-hero-copy>p { font-size:16px; }
+        .about-actions { flex-direction:column; }
+        .about-button { width:100%; }
+        .about-hero-visual { height:410px; margin-top:30px; }
+        .about-card-shape { width:300px; height:300px; right:0; }
+        .about-card { width:270px; }
+        .about-card-back { right:40px; top:60px; }
+        .about-card-front { right:0; top:170px; }
+        .about-float-one { right:0; top:15px; }
+        .about-float-two { left:0; bottom:0; }
+        .about-strip .about-container { display:block; padding:25px 0; }
+        .about-strip div div { display:grid; grid-template-columns:1fr 1fr; margin-top:18px; gap:14px; }
+        .about-story { padding:80px 0; }
+        .about-story-grid,.about-purpose-grid,.about-heading,.about-video-heading { grid-template-columns:1fr; gap:30px; }
+        .about-video { padding-bottom:80px; }
+        .about-video-frame { border-radius:18px; }
+        .about-video-frame video { min-height:300px; }
+        .about-video-note { left:14px; bottom:14px; }
+        .about-purpose { padding:70px 0; }
+        .about-purpose article,.about-purpose article:first-child,.about-purpose article:last-child { padding:30px 0; border-right:0; }
+        .about-purpose article:first-child { border-bottom:1px solid rgba(255,255,255,.2); }
+        .about-solutions { padding:80px 0; }
+        .about-solution-grid,.about-feature-list { grid-template-columns:1fr; }
+        .about-solution-featured { grid-column:auto; }
+        .about-solution { min-height:390px; }
+        .about-feature-list article:nth-child(odd) { border-right:0; padding-left:25px; }
+        .about-features { padding:80px 0; }
+        .about-values { padding:80px 0; }
+        .about-values-grid { grid-template-columns:1fr; }
+        .about-values-grid article { min-height:auto; border-right:0; }
+        .about-values-grid h3 { margin-top:35px; }
+        .about-final { padding:75px 0; }
+        .about-final .about-actions { width:100%; }
+    }
+</style>
 @endsection
