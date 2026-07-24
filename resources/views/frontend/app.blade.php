@@ -6,8 +6,8 @@
 <!-- Goodsoul_html/contact.html  20 Nov 2019 03:32:18 GMT -->
 <head>
 <meta charset="utf-8">
-<title>Emerald Cards- @yield('title')</title>
-<meta name="description" content="EmeraldCards emeraldcards">
+<title>Wowcard - @yield('title')</title>
+<meta name="description" content="Wowcard prepaid, gift, and corporate cards">
     <meta name="keywords" content=" Gift Cards, Prepaid cards, Gift solutions, Corporate Cards, Best Gift Cards in Nigeria, Best Gifts, Multistore cards, Cashless policy, Freedom to choose">
 
 <link rel="shortcut icon" href="{{asset('frontend/images/logo.png')}}" type="image/x-icon">
@@ -73,7 +73,7 @@
                 <div class="wrapper-box">
                     <div class="logo-column">
                         <div class="logo-box">
-                            <div class="logo"><a href="{{url('/')}}"><img style="height:60px; width: 100px;" src="{{ asset('assets/logo.png')}}" alt="" title=""></a></div>
+                            <div class="logo"><a href="{{url('/')}}"><img style="height:60px; width: 100px;" src="{{ asset('assets/logo.png')}}" alt="Wowcard" title="Wowcard"></a></div>
                         </div>
                     </div>
                     <div class="right-column">
@@ -119,7 +119,7 @@
                 <div class="wrapper-box">
                     <div class="logo-column">
                         <div class="logo-box">
-                            <div class="logo"><a href="{{url('/')}}"><img style="height:60px; width: 100px;" src="{{ asset('assets/logo.png')}}" alt="" title=""></a></div>
+                            <div class="logo"><a href="{{url('/')}}"><img style="height:60px; width: 100px;" src="{{ asset('assets/logo.png')}}" alt="Wowcard" title="Wowcard"></a></div>
                         </div>
                     </div>
                     <div class="menu-column">
@@ -146,7 +146,7 @@
         <!-- Mobile Menu  -->
         <div class="mobile-menu style-one">
             <div class="menu-box">
-                <div class="logo"><a href="{{url('/')}}"><img style="height:60px; width: 100px;" src="{{ asset('assets/logo.png')}}" alt="" title=""></a></div>
+                <div class="logo"><a href="{{url('/')}}"><img style="height:60px; width: 100px;" src="{{ asset('assets/logo.png')}}" alt="Wowcard" title="Wowcard"></a></div>
                 <!-- Main Menu -->
                 <nav class="main-menu navbar-expand-xl navbar-dark">
                     <div class="navbar-header">
@@ -188,7 +188,7 @@
                     <h4 class="widget-title">Contact</h4>
                     <ul>
                         <li>160 Awolowo Road, <br> Ikoyi,<br> Lagos.</li>
-                        <li><a href="mailto:support@goodsoul.com">Info@emeraldcards.com.ng</a></li>
+                        <li><a href="mailto:info@wowcard.com.ng">info@wowcard.com.ng</a></li>
                     </ul>
                     <h3><a href="tel:+211456789">08084719407</a></h3>
                 </div>
@@ -218,7 +218,7 @@
         <div class="footer-bottom">
             <div class="left-content">
                 <!-- <div class="icon"><img src="images/logo.png" alt=""></div> -->
-                <div class="copyright-text"><a href="#!"></a> <br>All Right Reserved &copy; Emerald Cards Solutions 2023 </div>
+                <div class="copyright-text"><a href="#!"></a> <br>All rights reserved &copy; Wowcard {{ date('Y') }}</div>
             </div>
             <div class="right-content">
                 <ul class="social-icon-three">

@@ -1,576 +1,354 @@
 @extends('frontend.app')
-@section('title', 'home')
+
+@section('title', 'Modern prepaid cards for every moment')
+
 @section('content')
-<!-- Bnner Section -->
-
-<section id="hero">
-
-    <div class="container">
-        <div class="row justify-content-between">
-            <div class="col-lg-7 pt-5 pt-lg-0 order-2 order-lg-1 d-flex align-items-center">
-                <div data-aos="zoom-out">
-                    <h1>Wow Card Solutions<span></span></h1>
-                    <h2>We create the best card products and services to help our customers achieve their goal of giving their loved ones the freedom to choose their own gift, and helping our corporate clients streamline cash-based businesses processes with the use of a card.
-                    </h2>
-                    <div class="row">
-                        <div class="col-lg-6">
-                            <div class="btn-home">
-                                <a target="_blank" rel="noopener" style="background:white; padding: 20px 30px; border-radius: 10px; color: coral; font-weight: 700; margin-top: 20px;" href="{{ config('app.appstore_url') }}">Download on the App Store <i class="fa fa-apple"></i> </a>
-                            </div>
-
-                        </div>
-                        <div class="col-lg-6">
-                            <div class="btn-home">
-                                <a target="_blank" rel="noopener" style="background:white; padding: 20px 30px; border-radius: 10px; color: coral; font-weight: 700; margin-top:20px;" href="{{ config('app.playstore_url') }}">Download on Play Store <i class="fa fa-google"></i> </a>
-                            </div>
-                        </div>
-                    </div>
+<div class="fintech-home">
+    <section class="fintech-hero">
+        <div class="fintech-orb fintech-orb-one"></div>
+        <div class="fintech-orb fintech-orb-two"></div>
+        <div class="fintech-container fintech-hero-grid">
+            <div class="fintech-hero-copy">
+                <div class="fintech-eyebrow"><span></span> Built for how Nigeria spends</div>
+                <h1>Give money more <em>meaning.</em></h1>
+                <p>Secure prepaid cards for thoughtful gifts, smarter team spending, and everyday freedom—accepted wherever your recipient wants to spend.</p>
+                <div class="fintech-actions">
+                    <a class="fintech-button fintech-button-primary" href="{{ route('shop.index') }}">
+                        Explore cards
+                        <span aria-hidden="true">→</span>
+                    </a>
+                    <a class="fintech-button fintech-button-secondary" href="{{ route('gifting') }}">For businesses</a>
                 </div>
-            </div>
-            <div class="col-lg-4 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="300">
-                <img src="{{asset('https://img.cdndtl.co.uk/q6b740ajikod/2d31697b-a2fc-4331-a8ab-a6fd48469ad7/d221c86d6ae21d32b912ab1c6407e03a/Cards-Generic-Hero-Desktop.png?auto=format&s=2a1e1e31fa2913636baa9734b52e5b77')}}" class="img-fluid animated" alt="">
-            </div>
-        </div>
-    </div>
-
-    <svg class="hero-waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28 " preserveAspectRatio="none">
-        <defs>
-            <path id="wave-path" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z">
-        </defs>
-        <g class="wave1">
-            <use xlink:href="#wave-path" x="50" y="3" fill="rgba(255,255,255, .1)">
-        </g>
-        <g class="wave2">
-            <use xlink:href="#wave-path" x="50" y="0" fill="rgba(255,255,255, .2)">
-        </g>
-        <g class="wave3">
-            <use xlink:href="#wave-path" x="50" y="9" fill="#fff">
-        </g>
-    </svg>
-
-</section><!-- End Hero -->
-
-<main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-        <div class="container">
-
-            <div class="row">
-                <div class="col-xl-5 col-lg-6 video-box d-flex justify-content-center align-items-stretch" data-aos="fade-right">
-                    <a href="{{asset('frontend/images/video2.mp4')}}" class="glightbox play-btn mb-4"></a>
-                </div>
-
-                <div class="col-xl-7 col-lg-6 icon-boxes d-flex flex-column align-items-stretch justify-content-center py-5 px-lg-5" data-aos="fade-left">
-                    <h3>ECS’s Credo
-                    </h3>
-
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="100">
-                        <div class="icon"><i class="bx bx-fingerprint"></i></div>
-                        <h4 class="title"><a href="">People First
-                            </a></h4>
-                        <p class="description">ECS it’s all about relationships. We believe that if we focus on helping our customers achieve their objectives, the company will achieve its own objective at the same time. We strongly advocate; People first, products second, profits third.
-                        </p>
-                    </div>
-
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="200">
-                        <div class="icon"><i class="bx bx-gift"></i></div>
-                        <h4 class="title"><a href="">Products Second</a></h4>
-                        <p class="description">We create the best card products and services to help our customers achieve their goal of giving their loved ones the freedom to choose their own gift, and helping our corporate clients streamline cash-based businesses processes with the use of a card.
-                        </p>
-                    </div>
-
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="300">
-                        <div class="icon"><i class="bx bx-atom"></i></div>
-                        <h4 class="title"><a href="">Profits Third
-                            </a></h4>
-                        <p class="description">If our focus is on people first and products and services second, then profits will inevitably follow.
-                        </p>
-                    </div>
-
+                <div class="fintech-trust-row">
+                    <div><strong>Secure</strong><span>Protected card funds</span></div>
+                    <div><strong>Flexible</strong><span>Spend across Nigeria</span></div>
+                    <div><strong>Personal</strong><span>A card for every moment</span></div>
                 </div>
             </div>
 
-        </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Features Section ======= -->
-    <section id="features" class="features">
-        <div class="container">
-
-            <div class="section-title" data-aos="fade-up">
-                <h2>Features</h2>
-                <p>Check The Features</p>
-            </div>
-
-            <div class="row" data-aos="fade-left">
-                <div class="col-lg-3 col-md-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="50">
-                        <i class="ri-store-line" style="color: #ffbb2c;"></i>
-                        <h3>Cashless Convenience
-                        </h3>
-                    </div>
+            <div class="fintech-card-stage" aria-label="Wowcard prepaid card preview">
+                <div class="fintech-card-glow"></div>
+                <img class="fintech-card fintech-card-back" src="{{ asset('designs/wowcard-payroll-card-premium.png') }}" alt="Wowcard payroll card">
+                <img class="fintech-card fintech-card-front" src="{{ asset('designs/wowcard-happy-birthday-card.png') }}" alt="Wowcard birthday gift card">
+                <div class="fintech-float fintech-float-top">
+                    <span class="fintech-float-icon">✓</span>
+                    <span><small>Card status</small><strong>Ready to spend</strong></span>
                 </div>
-                <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="100">
-                        <i class="ri-bar-chart-box-line" style="color: #5578ff;"></i>
-                        <h3>Versatile Spending</h3>
-                    </div>
+                <div class="fintech-float fintech-float-bottom">
+                    <span class="fintech-pulse"></span>
+                    <span><small>Works nationwide</small><strong>POS · Online · ATM</strong></span>
                 </div>
-                <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="150">
-                        <i class="ri-calendar-todo-line" style="color: #e80368;"></i>
-                        <h3>Freedom of Choice</h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="200">
-                        <i class="ri-paint-brush-line" style="color: #e361ff;"></i>
-                        <h3>Time and Cost Saving</h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="250">
-                        <i class="ri-database-2-line" style="color: #47aeff;"></i>
-                        <h3>Secure Online Shopping</h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="300">
-                        <i class="ri-gradienter-line" style="color: #ffa76e;"></i>
-                        <h3>Nationwide ATM Access</h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="350">
-                        <i class="ri-file-list-3-line" style="color: #11dbcf;"></i>
-                        <h3>Lost/Stolen Protection</h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="400">
-                        <i class="ri-price-tag-2-line" style="color: #4233ff;"></i>
-                        <h3>Transparent Costs
-                        </h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="450">
-                        <i class="ri-anchor-line" style="color: #b2904f;"></i>
-                        <h3>No Maintenance Fees
-                        </h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="500">
-                        <i class="ri-disc-line" style="color: #b20969;"></i>
-                        <h3>Reward Program
-                        </h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="550">
-                        <i class="ri-base-station-line" style="color: #ff5828;"></i>
-                        <h3>Excellent Customer Service
-                        </h3>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 mt-4">
-                    <div class="icon-box" data-aos="zoom-in" data-aos-delay="600">
-                        <i class="ri-fingerprint-line" style="color: #29cc61;"></i>
-                        <h3>Easy Registration
-                        </h3>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section><!-- End Features Section -->
-
-    <!-- ======= Counts Section ======= -->
-
-    <!-- ======= Details Section ======= -->
-
-    <!-- ======= Gallery Section ======= -->
-{{--    <section id="gallery" class="gallery">--}}
-{{--        <div class="container">--}}
-
-{{--            <div class="section-title" data-aos="fade-up">--}}
-{{--                <h2>Gallery</h2>--}}
-{{--                <p>Check our Gallery</p>--}}
-{{--            </div>--}}
-
-{{--            <div class="row g-0" data-aos="fade-left">--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">--}}
-{{--                        <a href="assets/img/gallery/gallery-1.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-1.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150">--}}
-{{--                        <a href="assets/img/gallery/gallery-2.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-2.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">--}}
-{{--                        <a href="assets/img/gallery/gallery-3.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-3.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">--}}
-{{--                        <a href="assets/img/gallery/gallery-4.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-4.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">--}}
-{{--                        <a href="assets/img/gallery/gallery-5.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-5.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="350">--}}
-{{--                        <a href="assets/img/gallery/gallery-6.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-6.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">--}}
-{{--                        <a href="assets/img/gallery/gallery-7.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-7.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--                <div class="col-lg-3 col-md-4">--}}
-{{--                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="450">--}}
-{{--                        <a href="assets/img/gallery/gallery-8.jpg" class="gallery-lightbox">--}}
-{{--                            <img src="assets/img/gallery/gallery-8.jpg" alt="" class="img-fluid">--}}
-{{--                        </a>--}}
-{{--                    </div>--}}
-{{--                </div>--}}
-
-{{--            </div>--}}
-
-{{--        </div>--}}
-{{--    </section><!-- End Gallery Section -->--}}
-
-    @if(count($testimonials) > 0)
-        <section id="testimonials" class="testimonials">
-            <div class="container">
-
-                <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-                    <div class="swiper-wrapper">
-
-                        @foreach($testimonials as $test)
-                            <div class="swiper-slide">
-                                <div class="testimonial-item">
-                                    <img src="{{asset($test->image)}}" class="testimonial-img" alt="">
-                                    <h3>{{$test->name}}</h3>
-                                    <h4>{{$test->title}}</h4>
-                                    <p>
-                                        <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                                       {{$test->content}}
-                                        <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                                    </p>
-                                </div>
-                            </div><!-- End testimonial item -->
-
-                        @endforeach
-
-                    </div>
-                    <div class="swiper-pagination"></div>
-                </div>
-
-            </div>
-        </section><!-- End Testimonials Section -->
-
-    @endif
-    <!-- ======= Testimonials Section ======= -->
-
-</main><!-- End #main -->
-
-
-    <section class="client-section">
-        <div class="auto-container">
-            <div class="sponsors-carousel owl-carousel owl-theme owl-nav-none owl-dots-none">
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Busy Bee Events.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Byge Collections.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top"><a href="#"><img src="{{asset('frontend/images/cl/Cherie Blair Foundation.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top"><a href="#"><img src="{{asset('frontend/images/cl/Coscharis group.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Elevation-Church-logo.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Enterprise Development Centre.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Exxon Mobil.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/First Bank.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Hephzibah Eye Care.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Immad Schools Lekki.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Inspiration FM.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Kinetic Associates.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/LBS.jpg')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Max FM Lagos Logo.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Pinnacle Medical Services.jpg')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/She Leads Africa.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Swift Networks.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/TVC Entertainment Logo.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/TVC News logo.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Verve.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Wichtech.png')}}" alt=""></a></div>
-                <div class="image" data-toggle="tooltip" data-placement="top" ><a href="#"><img src="{{asset('frontend/images/cl/Yeschilli-logo.png')}}" alt=""></a></div>
-
             </div>
         </div>
     </section>
 
-  <!--Faq section-->
-  <section style="margin-top:-150px; margin-bottom: -10px;" class="faq-section">
-    <div class="auto-container">
-        <h3 style="padding: 30px 50px; color: coral; font-weight:700;" >Frequently Asked Questions</h3>
-        <div class="faq-content-box">
-            <div class="accordion-box">
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>What are Gift Cards?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">If you want to buy someone a gift but you're having trouble figuring out what to get for them, a gift card can be a great solution. Maybe you don't know them well enough to be sure of what they want. Or maybe the person is someone close you but you simply don't know what they want at that time. That’s why we are here. There's no need to guess. With an Emerald gift card, they can choose whatever they actually want from any merchant or vendor of their choice.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block active">
-                    <div class="accord-btn"><span class="count"></span><h4>What are Emerald Gift Cards used for?</h4></div>
-                    <div class="accord-content collapsed">
-                        <div class="text">The Emerald Gift Cards are occasion-specific prepaid payment cards which can be pre-loaded with cash and given to friends, family and loved ones as a gift for them to spend at a store of their choice. The Emerald Gift Cards come in a wide range of design varieties like; Merry Christmas, Happy Married Life, Happy Valentine, Barka De Sallah, Happy Birthday, New Baby, etc. The cards are accepted nationwide as a means of payment for goods and services and at thousands of locations and numerous ATMs around the country. It can also be used to purchase goods online for e-commerce stores within Nigeria like; Jumia, Konga, Quickteller, and any indigenous online store which accepts web payments.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>How do I purchase any of the Emerald Cards?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">You can purchase the Emerald Gift Cards through our website, by calling our customer care lines; 081-2207-3786, or through the Emerald Cards App on IOS or Android store.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>How much are the Emerald Cards?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">The Emerald Cards are only N2,000</div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>How much can be loaded on an Emerald card?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">The cards be loaded with as low as N,1000 to a maximum of N500,000 at any point in time.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Where can you use the Emerald Cards?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">The Emerald Gift Card can be used at ANY store across the nation. It can be used in Grocery Stores, Salons, Restaurants, Spas, Retail shops, and even Online Nigerian Stores. ALL stores accept our cards, provided there is a POS machine to take the payment.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Doesn't the government already give plenty of foreign aid?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">We denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue.</div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Who can use the Emerald Card?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">Everyone! Students, Professionals, Youths, Elderly, etc.  Emerald Cards can be used by anyone at all and in any part of the country as long as there is POS machine to accept payment.                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>How soon will the card be delivered when I buy an Emerald Gift Card?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">Your Gift Card will be delivered to you the next day if you won’t be including any name on the card. However, if you want us to personalise the card by adding your name or the final recipient’s name, then your card will be ready for delivery three (3) days from the date of order.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Is there a for delivery charge and how much?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">Yes, a delivery charge but it ranges depending on your location so, see please see the options provided at checkout.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Can I buy more than one card at a time?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">Yes, you can buy more than one Gift Card but upon activation of the cards, the details of the intended or final beneficiaries will be required.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>How do I check the balance on the card?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text"> Your balance can be seen on the Emerald Cards App once you have downloaded it and registered. You can also do a lot of other activities via the App like accessing your card statement, blocking your card if it is lost, loading your card, etc.
-
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Can I reload my Emerald Card?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">The cards can be reloaded via the Emerald Cards App. You’ll find a section on there that reads “Top up/ Reload your Card”. Reload fees apply.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Can someone send money to my Emerald Card?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">Yes, you will find more information about this on the welcome envelope which contains your card. The information regarding the account details linked to your card is also shown on the back of the card. You can simply send this to your friend and they will be able to send funds to your Emerald Card.
-
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Can the Emerald Gift Cards be used abroad?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">No, majority of the Emerald Gift Cards sit on the Verve platform which are predominantly for usage within Nigeria. If you require a prepaid Visa or MasterCard for use abroad, please contact our customer care line as those cards are made available on demand If you require a digital USD Visa or MasterCard which can be used to pay for items or bills on international sites such as Netflix, Prime Video, etc, abroad, that is available via the Emerald Cards App.
-
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>What is the difference between the Emerald Gift Card and the Debit Card from my bank?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">The Emerald Cards are not linked to your current or savings account. The funds on your card sits in a virtual account. The transactions you carry out are limited to whatever amount you have pre-loaded on the card. Unlike your debit card which is linked to your bank account and everything in your current or savings account can be accessed
-
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Does the Emerald card expire?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">Yes. Although, the cards have a validity / expiry date for security reasons, the funds on the card never expire.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>What happens if I still have funds on my card but the card has expired?</h4></div>
-                    <div class="accord-content">
-                        <div class="text">If your card has expired and you still have funds on it, no problem at all. Just order a replacement card and reach out to our customer care line for us to transfer the remaining balance onto your new card.
-
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>How do I Activate my Emerald Card?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">For your security, all Emerald cards are delivered inactivated.  We will require you to activate by visiting the Emerald Cards App and click on the button that says ‘Activate Your Card’ and within a few minutes, you can be ready to use.
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
-                <!--Start single accordion box-->
-                <div class="accordion accordion-block">
-                    <div class="accord-btn"><span class="count"></span><h4>Are my funds secure?
-                    </h4></div>
-                    <div class="accord-content">
-                        <div class="text">Yes, Emerald Cards Solutions is a registered scheme with Sterling Bank, regulated by the Central Bank of Nigeria (CBN), thus all funds on the cards are protected by Nigeria Deposit Insurance Corporation. (NDIC)
-                        </div>
-                    </div>
-                </div>
-                <!--End single accordion box-->
-
+    <section class="fintech-proof">
+        <div class="fintech-container fintech-proof-inner">
+            <p>One card. More possibilities.</p>
+            <div class="fintech-proof-items">
+                <span><b>01</b> Instant choice</span>
+                <span><b>02</b> Transparent costs</span>
+                <span><b>03</b> Easy card control</span>
+                <span><b>04</b> Human support</span>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-    <style>
+    <section class="fintech-section">
+        <div class="fintech-container">
+            <div class="fintech-section-heading">
+                <div>
+                    <div class="fintech-kicker">Designed around real life</div>
+                    <h2>One platform.<br>Three smarter ways to pay.</h2>
+                </div>
+                <p>From birthdays to business expenses, Wowcard gives every naira a clear purpose—without limiting where it can go.</p>
+            </div>
 
-        .btn-home{
-            margin-top:20px;
-        }
+            <div class="fintech-solutions">
+                <a href="{{ route('shop.index') }}" class="fintech-solution fintech-solution-featured">
+                    <div>
+                        <span class="fintech-solution-number">01</span>
+                        <h3>Gift cards</h3>
+                        <p>Give them the freedom to choose, wrapped in a card that still feels personal.</p>
+                    </div>
+                    <img src="{{ asset('designs/wowcard-just-for-you-card.png') }}?v=2" alt="Wowcard just for you gift card">
+                    <span class="fintech-link">Find the perfect card →</span>
+                </a>
+                <a href="{{ route('gifting') }}" class="fintech-solution">
+                    <div class="fintech-solution-icon">◎</div>
+                    <span class="fintech-solution-number">02</span>
+                    <h3>Corporate cards</h3>
+                    <p>Handle incentives, payroll extras, and operational spending with less cash and more control.</p>
+                    <span class="fintech-link">Explore business gifting →</span>
+                </a>
+                <a href="{{ route('product') }}" class="fintech-solution fintech-solution-dark">
+                    <div class="fintech-solution-icon">↗</div>
+                    <span class="fintech-solution-number">03</span>
+                    <h3>Everyday prepaid</h3>
+                    <p>Load what you need and spend confidently online, at POS terminals, or at ATMs nationwide.</p>
+                    <span class="fintech-link">See card products →</span>
+                </a>
+            </div>
+        </div>
+    </section>
 
-        .btn-home a{
+    <section class="fintech-how">
+        <div class="fintech-container fintech-how-grid">
+            <div class="fintech-how-visual">
+                <div class="fintech-phone">
+                    <div class="fintech-phone-top"><span></span><b>9:41</b><span>●●●</span></div>
+                    <div class="fintech-phone-brand">wow<span>card</span></div>
+                    <p>Available balance</p>
+                    <h3>₦125,000<span>.00</span></h3>
+                    <div class="fintech-mini-card">
+                        <small>WOWCARD PREPAID</small>
+                        <b>•••• &nbsp; 4821</b>
+                        <span>VALID THRU &nbsp; 08/29</span>
+                    </div>
+                    <div class="fintech-phone-actions">
+                        <span><i>＋</i>Top up</span><span><i>↗</i>Send</span><span><i>⌁</i>More</span>
+                    </div>
+                </div>
+            </div>
+            <div class="fintech-how-copy">
+                <div class="fintech-kicker">Simple by design</div>
+                <h2>From thoughtful idea to ready-to-spend.</h2>
+                <div class="fintech-steps">
+                    <div><span>1</span><p><strong>Choose a card</strong>Pick a design that fits the person, purpose, or occasion.</p></div>
+                    <div><span>2</span><p><strong>Set the value</strong>Load an amount that works for you, with clear costs upfront.</p></div>
+                    <div><span>3</span><p><strong>Send and delight</strong>We prepare the card for delivery, ready for secure activation.</p></div>
+                </div>
+                <a class="fintech-text-link" href="{{ route('shop.index') }}">Start with a card <span>→</span></a>
+            </div>
+        </div>
+    </section>
 
-        }
+    <section class="fintech-security">
+        <div class="fintech-container fintech-security-grid">
+            <div>
+                <div class="fintech-kicker fintech-kicker-light">Confidence comes standard</div>
+                <h2>Money deserves serious protection.</h2>
+            </div>
+            <div class="fintech-security-copy">
+                <p>Your card is delivered inactive and brought to life securely by you. If it is misplaced, card controls help you act quickly.</p>
+                <div class="fintech-security-points">
+                    <span><i>✓</i>Secure activation</span>
+                    <span><i>✓</i>Lost-card protection</span>
+                    <span><i>✓</i>Balance visibility</span>
+                    <span><i>✓</i>Dedicated support</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        @media(max-width: 768px){
-            .btn-home{
-                margin-top:50px;
-            }
-        }
-    </style>
+    @if($testimonials->isNotEmpty())
+        <section class="fintech-section fintech-stories">
+            <div class="fintech-container">
+                <div class="fintech-kicker">Customer stories</div>
+                <h2>Trusted for moments that matter.</h2>
+                <div class="fintech-testimonial-grid">
+                    @foreach($testimonials->take(3) as $testimonial)
+                        <article class="fintech-testimonial">
+                            <div class="fintech-stars">★★★★★</div>
+                            <blockquote>“{{ $testimonial->content }}”</blockquote>
+                            <div class="fintech-person">
+                                <img src="{{ asset($testimonial->image) }}" alt="{{ $testimonial->name }}">
+                                <span><strong>{{ $testimonial->name }}</strong><small>{{ $testimonial->title }}</small></span>
+                            </div>
+                        </article>
+                    @endforeach
+                </div>
+            </div>
+        </section>
+    @endif
 
+    <section class="fintech-final">
+        <div class="fintech-container fintech-final-inner">
+            <div>
+                <div class="fintech-kicker fintech-kicker-light">Ready when you are</div>
+                <h2>A better card for every kind of giving.</h2>
+            </div>
+            <a class="fintech-button fintech-button-white" href="{{ route('shop.index') }}">Choose your card <span>→</span></a>
+        </div>
+    </section>
+</div>
 
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+    :root { --ft-ink:#21142f; --ft-green:#60269e; --ft-mint:#eadcff; --ft-cream:#faf7ff; --ft-line:#e8dff1; --ft-orange:#ff5f15; }
+    .fintech-home { color:var(--ft-ink); background:#fff; font-family:'DM Sans',sans-serif; overflow:hidden; }
+    .fintech-home *, .fintech-home *:before, .fintech-home *:after { box-sizing:border-box; }
+    .fintech-container { width:min(1180px, calc(100% - 48px)); margin:0 auto; }
+    .fintech-home h1,.fintech-home h2,.fintech-home h3 { font-family:'Manrope',sans-serif; color:inherit; margin:0; letter-spacing:-.045em; }
+    .fintech-home p { margin:0; }
+
+    body:has(.fintech-home) .main-header .header-upper { background:var(--ft-cream); border-bottom:1px solid rgba(33,20,47,.08); }
+    body:has(.fintech-home) .main-header .header-upper .wrapper-box { min-height:86px; }
+    body:has(.fintech-home) .main-header .header-upper .nav-outer:before { display:none; }
+    body:has(.fintech-home) .main-menu .navigation>li>a { color:var(--ft-ink); font-family:'DM Sans',sans-serif; font-size:14px; font-weight:600; text-transform:none; letter-spacing:0; }
+    body:has(.fintech-home) .main-header .logo img { object-fit:contain; }
+
+    .fintech-hero { position:relative; min-height:730px; padding:90px 0 78px; background:var(--ft-cream); isolation:isolate; }
+    .fintech-hero-grid { min-height:560px; display:grid; grid-template-columns:1.03fr .97fr; align-items:center; gap:70px; }
+    .fintech-eyebrow,.fintech-kicker { color:var(--ft-green); text-transform:uppercase; letter-spacing:.16em; font-size:12px; font-weight:700; }
+    .fintech-eyebrow { display:flex; align-items:center; gap:10px; margin-bottom:25px; }
+    .fintech-eyebrow span { width:8px; height:8px; border-radius:50%; background:var(--ft-orange); box-shadow:0 0 0 5px rgba(255,95,21,.14); }
+    .fintech-hero h1 { max-width:620px; font-size:clamp(58px,6vw,86px); line-height:.98; font-weight:700; }
+    .fintech-hero h1 em { color:var(--ft-green); font-style:normal; }
+    .fintech-hero-copy>p { max-width:590px; margin-top:28px; color:#5f536b; font-size:19px; line-height:1.7; }
+    .fintech-actions { display:flex; gap:12px; margin-top:38px; }
+    .fintech-button { min-height:56px; display:inline-flex; align-items:center; justify-content:center; gap:24px; padding:0 25px; border-radius:12px; font-size:15px; font-weight:700; transition:.25s ease; }
+    .fintech-button:hover { transform:translateY(-2px); }
+    .fintech-button-primary { color:#fff; background:var(--ft-green); box-shadow:0 15px 35px rgba(96,38,158,.22); }
+    .fintech-button-primary:hover { color:#fff; background:#4d1d82; }
+    .fintech-button-secondary { color:var(--ft-ink); border:1px solid #d9cde5; background:rgba(255,255,255,.5); }
+    .fintech-button-secondary:hover { color:var(--ft-green); border-color:var(--ft-green); }
+    .fintech-trust-row { display:flex; gap:25px; margin-top:45px; padding-top:25px; border-top:1px solid #ded4e8; }
+    .fintech-trust-row div { display:flex; flex-direction:column; gap:4px; }
+    .fintech-trust-row strong { font-size:13px; }
+    .fintech-trust-row span { color:#77817d; font-size:11px; }
+    .fintech-card-stage { position:relative; height:500px; }
+    .fintech-card { position:absolute; width:390px; border-radius:20px; filter:drop-shadow(0 30px 35px rgba(18,43,35,.22)); }
+    .fintech-card-front { top:165px; right:5px; z-index:3; transform:rotate(-5deg); }
+    .fintech-card-back { top:55px; right:80px; z-index:2; transform:rotate(8deg); }
+    .fintech-card-glow { position:absolute; width:390px; height:390px; right:20px; top:45px; border-radius:50%; background:var(--ft-mint); filter:blur(2px); opacity:.8; }
+    .fintech-float { position:absolute; z-index:4; display:flex; align-items:center; gap:12px; padding:12px 16px; border:1px solid rgba(255,255,255,.8); border-radius:14px; background:rgba(255,255,255,.9); box-shadow:0 15px 30px rgba(16,28,25,.12); backdrop-filter:blur(12px); }
+    .fintech-float-top { top:34px; right:-20px; }
+    .fintech-float-bottom { left:-25px; bottom:53px; }
+    .fintech-float small,.fintech-float strong { display:block; }
+    .fintech-float small { color:#7a8782; font-size:10px; margin-bottom:2px; }
+    .fintech-float strong { font-size:12px; }
+    .fintech-float-icon { width:31px; height:31px; display:grid; place-items:center; color:#fff; border-radius:9px; background:var(--ft-green); }
+    .fintech-pulse { width:9px; height:9px; border-radius:50%; background:var(--ft-orange); box-shadow:0 0 0 5px rgba(255,95,21,.15); }
+    .fintech-orb { position:absolute; border-radius:50%; z-index:-1; }
+    .fintech-orb-one { width:160px;height:160px;left:-90px;top:75px;border:40px solid rgba(255,122,69,.12); }
+    .fintech-orb-two { width:110px;height:110px;right:37%;bottom:-65px;background:rgba(234,220,255,.8); }
+
+    .fintech-proof { background:var(--ft-ink); color:#fff; }
+    .fintech-proof-inner { min-height:100px; display:flex; align-items:center; justify-content:space-between; gap:35px; }
+    .fintech-proof-inner>p { font-family:'Manrope'; font-weight:700; font-size:17px; white-space:nowrap; }
+    .fintech-proof-items { display:flex; flex:1; justify-content:flex-end; gap:40px; }
+    .fintech-proof-items span { color:#c3ccc8; font-size:13px; }
+    .fintech-proof-items b { color:#caa7f4; margin-right:7px; font-size:10px; }
+
+    .fintech-section { padding:120px 0; }
+    .fintech-section-heading { display:grid; grid-template-columns:1.2fr .8fr; align-items:end; gap:80px; margin-bottom:55px; }
+    .fintech-kicker { margin-bottom:18px; }
+    .fintech-section-heading h2,.fintech-how h2,.fintech-stories>div>h2 { font-size:clamp(38px,4.2vw,58px); line-height:1.08; }
+    .fintech-section-heading>p { color:#61706b; line-height:1.75; font-size:16px; padding-bottom:6px; }
+    .fintech-solutions { display:grid; grid-template-columns:1.35fr .825fr .825fr; gap:18px; }
+    .fintech-solution { position:relative; min-height:420px; padding:35px; display:flex; flex-direction:column; color:var(--ft-ink); background:#faf7fd; border:1px solid var(--ft-line); border-radius:22px; overflow:hidden; transition:.3s ease; }
+    .fintech-solution:hover { color:var(--ft-ink); transform:translateY(-5px); box-shadow:0 22px 45px rgba(23,45,37,.09); }
+    .fintech-solution-featured { color:#fff; background:var(--ft-green); border:0; }
+    .fintech-solution-featured:hover,.fintech-solution-dark:hover { color:#fff; }
+    .fintech-solution-dark { color:#fff; background:var(--ft-ink); border:0; }
+    .fintech-solution-number { display:block; margin-bottom:24px; color:#799087; font-size:11px; }
+    .fintech-solution-featured .fintech-solution-number { color:#dac3f2; }
+    .fintech-solution h3 { font-size:29px; margin-bottom:14px; }
+    .fintech-solution p { color:#67746f; font-size:14px; line-height:1.65; }
+    .fintech-solution-featured p,.fintech-solution-dark p { color:rgba(255,255,255,.68); max-width:260px; }
+    .fintech-solution img { position:absolute; width:280px; right:-35px; bottom:35px; transform:rotate(-9deg); filter:drop-shadow(0 18px 22px rgba(0,0,0,.25)); }
+    .fintech-link { margin-top:auto; font-size:13px; font-weight:700; }
+    .fintech-solution-featured .fintech-link { position:relative; z-index:2; }
+    .fintech-solution-icon { width:48px; height:48px; margin-bottom:55px; display:grid; place-items:center; border-radius:50%; color:var(--ft-green); background:#eee1fc; font-size:22px; }
+
+    .fintech-how { padding:110px 0; background:var(--ft-cream); }
+    .fintech-how-grid { display:grid; grid-template-columns:.9fr 1.1fr; align-items:center; gap:120px; }
+    .fintech-how-visual { min-height:620px; display:grid; place-items:center; border-radius:32px; background:linear-gradient(145deg,#f0e5ff,#c7a2ef); }
+    .fintech-phone { width:290px; min-height:550px; padding:22px; border:8px solid var(--ft-ink); border-radius:38px; background:#fdfbff; box-shadow:0 30px 60px rgba(96,38,158,.24); }
+    .fintech-phone-top { display:flex; justify-content:space-between; font-size:9px; }
+    .fintech-phone-brand { margin:45px 0 40px; color:var(--ft-green); font-family:'Manrope'; font-size:19px; font-weight:800; }
+    .fintech-phone-brand span { color:var(--ft-orange); }
+    .fintech-phone>p { color:#75817d; font-size:11px; }
+    .fintech-phone>h3 { margin:6px 0 24px; font-size:31px; letter-spacing:-.04em; }
+    .fintech-phone>h3 span { font-size:17px; }
+    .fintech-mini-card { height:154px; padding:22px; display:flex; flex-direction:column; border-radius:18px; color:#fff; background:linear-gradient(135deg,#7d38bd,#4a176f); box-shadow:0 15px 30px rgba(96,38,158,.28); }
+    .fintech-mini-card small { font-size:8px; letter-spacing:.12em; }
+    .fintech-mini-card b { margin:auto 0 10px; font-size:16px; }
+    .fintech-mini-card span { font-size:8px; }
+    .fintech-phone-actions { display:flex; justify-content:space-around; margin-top:30px; color:#64716c; font-size:9px; text-align:center; }
+    .fintech-phone-actions span { display:flex; flex-direction:column; gap:8px; }
+    .fintech-phone-actions i { width:34px;height:34px;display:grid;place-items:center;margin:auto;border-radius:50%;color:var(--ft-green);background:#eee4f7;font-style:normal;font-size:16px; }
+    .fintech-how-copy>h2 { margin-bottom:42px; }
+    .fintech-steps>div { display:grid; grid-template-columns:42px 1fr; gap:18px; padding:22px 0; border-top:1px solid #ded4e8; }
+    .fintech-steps>div>span { width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#eadcf8;color:var(--ft-green);font-size:12px;font-weight:700; }
+    .fintech-steps p { color:#68746f; font-size:14px; line-height:1.65; }
+    .fintech-steps strong { display:block; margin-bottom:5px; color:var(--ft-ink); font-size:16px; }
+    .fintech-text-link { display:inline-flex;gap:30px;margin-top:28px;color:var(--ft-green);font-weight:700;border-bottom:1px solid var(--ft-green);padding-bottom:5px; }
+
+    .fintech-security { padding:100px 0; color:#fff; background:var(--ft-green); }
+    .fintech-security-grid { display:grid; grid-template-columns:1fr 1fr; gap:110px; align-items:center; }
+    .fintech-kicker-light { color:#e2cafc; }
+    .fintech-security h2 { max-width:520px; font-size:clamp(40px,4.5vw,60px); line-height:1.08; }
+    .fintech-security-copy>p { color:#eadcf8; font-size:17px; line-height:1.75; }
+    .fintech-security-points { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:35px; }
+    .fintech-security-points span { display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600; }
+    .fintech-security-points i { width:24px;height:24px;display:grid;place-items:center;border-radius:50%;color:var(--ft-green);background:var(--ft-mint);font-style:normal;font-size:11px; }
+
+    .fintech-stories { background:#fff; }
+    .fintech-stories>div>h2 { margin-bottom:45px; }
+    .fintech-testimonial-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:18px; }
+    .fintech-testimonial { padding:32px;border:1px solid var(--ft-line);border-radius:18px;background:#fafbf8; }
+    .fintech-stars { color:#f3a52a;letter-spacing:3px;font-size:12px; }
+    .fintech-testimonial blockquote { min-height:120px;margin:20px 0;color:#394640;font-size:15px;line-height:1.7; }
+    .fintech-person { display:flex;align-items:center;gap:12px; }
+    .fintech-person img { width:42px;height:42px;border-radius:50%;object-fit:cover; }
+    .fintech-person strong,.fintech-person small { display:block; }
+    .fintech-person strong { font-size:13px; }
+    .fintech-person small { color:#818c87;font-size:10px;margin-top:2px; }
+
+    .fintech-final { padding:85px 0;color:#fff;background:var(--ft-ink); }
+    .fintech-final-inner { display:flex;align-items:center;justify-content:space-between;gap:40px; }
+    .fintech-final h2 { max-width:720px;font-size:clamp(38px,4vw,58px);line-height:1.08; }
+    .fintech-button-white { flex-shrink:0;color:var(--ft-ink);background:#fff; }
+    .fintech-button-white:hover { color:var(--ft-green); }
+
+    @media(max-width:991px) {
+        .fintech-hero-grid,.fintech-how-grid,.fintech-security-grid { grid-template-columns:1fr; }
+        .fintech-hero { padding-top:70px; }
+        .fintech-hero-grid { gap:25px; }
+        .fintech-card-stage { width:min(550px,100%); margin:auto; }
+        .fintech-solutions { grid-template-columns:1fr 1fr; }
+        .fintech-solution-featured { grid-column:1/-1; }
+        .fintech-section-heading { gap:40px; }
+        .fintech-proof-inner { padding:24px 0;align-items:flex-start; }
+        .fintech-proof-items { display:grid;grid-template-columns:1fr 1fr;gap:18px; }
+        .fintech-how-grid { gap:70px; }
+        .fintech-how-visual { min-height:600px; }
+        .fintech-security-grid { gap:45px; }
+        .fintech-testimonial-grid { grid-template-columns:1fr; }
+        .fintech-testimonial blockquote { min-height:auto; }
+    }
+    @media(max-width:767px) {
+        .fintech-container { width:min(100% - 32px,1180px); }
+        .fintech-hero { min-height:auto;padding:65px 0 50px; }
+        .fintech-hero h1 { font-size:50px; }
+        .fintech-hero-copy>p { font-size:16px; }
+        .fintech-actions { flex-direction:column; }
+        .fintech-trust-row { display:grid;grid-template-columns:1fr 1fr; }
+        .fintech-card-stage { height:370px;margin-top:35px; }
+        .fintech-card { width:270px;border-radius:14px; }
+        .fintech-card-back { top:40px;right:45px; }
+        .fintech-card-front { top:135px;right:0; }
+        .fintech-card-glow { width:300px;height:300px;right:5px; }
+        .fintech-float-top { right:0;top:5px; }
+        .fintech-float-bottom { left:0;bottom:5px; }
+        .fintech-proof-inner { display:block; }
+        .fintech-proof-items { margin-top:22px; }
+        .fintech-section { padding:80px 0; }
+        .fintech-section-heading { grid-template-columns:1fr;gap:20px; }
+        .fintech-solutions { grid-template-columns:1fr; }
+        .fintech-solution-featured { grid-column:auto; }
+        .fintech-solution { min-height:370px; }
+        .fintech-solution img { width:235px; }
+        .fintech-how { padding:75px 0; }
+        .fintech-how-visual { min-height:530px; }
+        .fintech-phone { transform:scale(.88); }
+        .fintech-security { padding:75px 0; }
+        .fintech-security-points { grid-template-columns:1fr; }
+        .fintech-final-inner { align-items:flex-start;flex-direction:column; }
+        .fintech-button-white { width:100%; }
+    }
+</style>
 @endsection
